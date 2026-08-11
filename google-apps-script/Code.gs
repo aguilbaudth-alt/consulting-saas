@@ -22,6 +22,7 @@ const OWNER_EMAIL = "aguilbaud.th@gmail.com";
 const GUIDE_PDF_URLS = {
   en: "https://leanovex.com/guides/Supplier_Audit_Guide_Thailand.pdf",
   fr: "https://leanovex.com/guides/Supplier_Audit_Guide_Thailand_FR.pdf",
+  de: "https://leanovex.com/guides/Supplier_Audit_Guide_Thailand_DE.pdf",
 };
 
 const SOURCE_LABELS = {
@@ -82,6 +83,33 @@ const EMAIL_TEMPLATES = {
       );
     },
   },
+  de: {
+    guideSubject: "Ihr Leitfaden: 10 Warnsignale beim Sourcing von Lieferanten in Thailand",
+    guideBody: function (name) {
+      return (
+        "<p>Guten Tag " +
+        name +
+        ",</p>" +
+        "<p>vielen Dank für Ihr Interesse an unserem Leitfaden. Die deutsche Ausgabe ist dieser " +
+        "E-Mail als PDF beigefügt. Sie basiert auf mehr als 20 Jahren praktischer Erfahrung und " +
+        "über 500 Werksaudits in Asien.</p>" +
+        "<p>Wenn Sie eine unabhängige Einschätzung Ihrer aktuellen Lieferanten wünschen, antworten " +
+        "Sie einfach auf diese E-Mail. Gerne vereinbaren wir ein unverbindliches Beratungsgespräch.</p>" +
+        "<p>Mit freundlichen Grüßen<br>Antoine</p>"
+      );
+    },
+    contactSubject: "Wir haben Ihre Beratungsanfrage erhalten",
+    contactBody: function (name) {
+      return (
+        "<p>Guten Tag " +
+        name +
+        ",</p>" +
+        "<p>vielen Dank für Ihre Nachricht. Ihre Anfrage ist bei mir eingegangen. Ich melde mich " +
+        "innerhalb eines Werktags bei Ihnen, damit wir einen passenden Termin vereinbaren können.</p>" +
+        "<p>Mit freundlichen Grüßen<br>Antoine</p>"
+      );
+    },
+  },
 };
 
 function getTemplate(lang) {
@@ -91,7 +119,7 @@ function getTemplate(lang) {
 function doPost(e) {
   const data = JSON.parse(e.postData.contents);
   const { name, email, company, phone, message, source } = data;
-  const lang = data.lang === "fr" ? "fr" : "en";
+  const lang = data.lang === "fr" || data.lang === "de" ? data.lang : "en";
 
   if (!name || !email || !company || !source) {
     return jsonResponse({ ok: false, error: "Missing required fields" });
@@ -139,7 +167,12 @@ function appendRow({ name, email, company, phone, message, source, lang, emailSt
 function sendGuideEmail(to, name, lang) {
   const template = getTemplate(lang);
   const pdfUrl = GUIDE_PDF_URLS[lang] || GUIDE_PDF_URLS.en;
-  const fileName = lang === "fr" ? "Supplier_Audit_Guide_Thailand_FR.pdf" : "Supplier_Audit_Guide_Thailand.pdf";
+  const fileNames = {
+    en: "Supplier_Audit_Guide_Thailand.pdf",
+    fr: "Supplier_Audit_Guide_Thailand_FR.pdf",
+    de: "Supplier_Audit_Guide_Thailand_DE.pdf",
+  };
+  const fileName = fileNames[lang] || fileNames.en;
   const attachments = [UrlFetchApp.fetch(pdfUrl).getBlob().setName(fileName)];
 
   MailApp.sendEmail({

@@ -4,7 +4,7 @@ import type { Language } from "../i18n/translations";
 import { TESTIMONIALS } from "../data/testimonials";
 import { advanceTestimonialOffset } from "./testimonialScroll";
 
-const resolveName = (name: string | { en: string; fr: string }, language: Language) =>
+const resolveName = (name: string | Record<Language, string>, language: Language) =>
   typeof name === "string" ? name : name[language];
 
 const Avatar = ({ name, photo }: { name: string; photo: string }) => {
@@ -143,6 +143,7 @@ export const TestimonialsSection = () => {
         <div ref={trackRef} className="flex w-max gap-6">
           {track.map((testimonial, i) => {
             const name = resolveName(testimonial.name, language);
+            const title = resolveName(testimonial.title, language);
             return (
               <div
                 key={i}
@@ -156,7 +157,7 @@ export const TestimonialsSection = () => {
                   <div>
                     <p className="font-semibold text-blue-950">{name}</p>
                     <p className="text-xs text-slate-500">
-                      {testimonial.title ? `${testimonial.title}, ` : ""}
+                      {title ? `${title}, ` : ""}
                       {testimonial.company}
                     </p>
                   </div>

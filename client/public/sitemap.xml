@@ -5,112 +5,288 @@
     <loc>https://www.leanovex.com/en</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en"/>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en"/>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/about</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/about"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/about"/>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/about</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/about"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/about"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/about"/>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/audit-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/audit-guide"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/audit-guide"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/audit-guide</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/audit-guide"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/audit-guide"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/audit-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/audit-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/audit-guide"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/contact</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/contact"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/contact</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/contact"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/contact"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/contact"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/pur</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/pur"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/pur</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/pur"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/pur</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/pur"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/pur"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/ba-sh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/ba-sh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/ba-sh</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ba-sh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ba-sh"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/cobra-advanced-composites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/cobra-advanced-composites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/cobra-advanced-composites</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/cobra-advanced-composites"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/cobra-advanced-composites"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/driessen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/driessen"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/driessen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/driessen"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/driessen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/driessen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/driessen"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/ista</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ista"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/ista</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ista"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/ista</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/ista"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/ista"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/datamars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/datamars"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/datamars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/datamars"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/datamars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/datamars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/datamars"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/b-braun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/b-braun"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/b-braun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/b-braun"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/b-braun</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/b-braun"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/b-braun"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/en/portfolio/renault-nissan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.leanovex.com/fr/portfolio/renault-nissan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.leanovex.com/de/portfolio/renault-nissan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.leanovex.com/fr/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.leanovex.com/de/portfolio/renault-nissan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.leanovex.com/en/portfolio/renault-nissan"/>
     <priority>0.5</priority>
   </url>
 </urlset>

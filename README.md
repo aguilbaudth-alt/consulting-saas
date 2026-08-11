@@ -1,13 +1,13 @@
 # LEANOVEX Consulting
 
-Bilingual consulting website for LEANOVEX, with a React marketing frontend, Auth0 authentication screens, lead capture through Google Apps Script, and a separate Express/PostgreSQL backend retained in the repository.
+Multilingual consulting website for LEANOVEX, with a React marketing frontend, Auth0 authentication screens, lead capture through Google Apps Script, and a separate Express/PostgreSQL backend retained in the repository.
 
 ## Current architecture
 
 ### Public website (`client`)
 
 - React 18, TypeScript, Vite, and Tailwind CSS
-- English and French routes with React Router
+- English, French, and German routes with React Router
 - Marketing pages, portfolio, testimonials, contact form, and supplier audit guide
 - Auth0 for the login and registration screens
 - Google Apps Script for the contact and guide-request forms
@@ -29,6 +29,13 @@ This API remains functional code, but the current frontend uses Auth0 for authen
 `google-apps-script/Code.gs` contains the separately deployed Web App used by the public forms. It writes leads to a Google Sheet and sends acknowledgement and notification emails.
 
 Updating this file in Git does not update the deployed script. Google Apps Script must be versioned and deployed separately.
+
+The German supplier-audit PDF and sitemap can be regenerated from the repository root:
+
+```bash
+python3 scripts/generate_german_guide.py
+node scripts/generate_sitemap.mjs
+```
 
 ## Prerequisites
 

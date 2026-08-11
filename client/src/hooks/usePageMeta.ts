@@ -29,13 +29,15 @@ export const usePageMeta = (title?: string, description?: string) => {
       meta.setAttribute("content", description ?? DEFAULT_DESCRIPTION);
     }
 
-    const lang = pathname.split("/")[1] === "fr" ? "fr" : "en";
+    const pathLang = pathname.split("/")[1];
+    const lang = pathLang === "fr" || pathLang === "de" ? pathLang : "en";
     document.documentElement.lang = lang;
 
-    const restOfPath = pathname.replace(/^\/(en|fr)/, "");
+    const restOfPath = pathname.replace(/^\/(en|fr|de)/, "");
     setLink("canonical", null, `${SITE_URL}/${lang}${restOfPath}`);
     setLink("alternate", "en", `${SITE_URL}/en${restOfPath}`);
     setLink("alternate", "fr", `${SITE_URL}/fr${restOfPath}`);
+    setLink("alternate", "de", `${SITE_URL}/de${restOfPath}`);
     setLink("alternate", "x-default", `${SITE_URL}/en${restOfPath}`);
 
     return () => {

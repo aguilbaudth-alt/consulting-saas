@@ -5,7 +5,7 @@ import { LANG_STORAGE_KEY, LanguageContext } from "./useLanguage";
 const DEFAULT_LANGUAGE: Language = "en";
 
 const detectLangFromPath = (pathname: string): Language | null => {
-  const match = pathname.match(/^\/(en|fr)(?:\/|$)/);
+  const match = pathname.match(/^\/(en|fr|de)(?:\/|$)/);
   return match ? (match[1] as Language) : null;
 };
 
@@ -13,7 +13,10 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const location = useLocation();
   const navigate = useNavigate();
   const urlLang = detectLangFromPath(location.pathname);
-  const language: Language = urlLang ?? DEFAULT_LANGUAGE;
+  const storedLanguage = window.localStorage.getItem(LANG_STORAGE_KEY);
+  const fallbackLanguage: Language =
+    storedLanguage === "fr" || storedLanguage === "de" ? storedLanguage : DEFAULT_LANGUAGE;
+  const language: Language = urlLang ?? fallbackLanguage;
 
   useEffect(() => {
     window.localStorage.setItem(LANG_STORAGE_KEY, language);
