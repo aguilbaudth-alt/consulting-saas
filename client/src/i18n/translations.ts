@@ -1,4 +1,4 @@
-export type Language = "en" | "fr";
+export type Language = "en" | "fr" | "de";
 
 interface PillarText {
   title: string;
@@ -16,6 +16,14 @@ export interface Translations {
   footer: {
     tagline: string;
     rights: string;
+  };
+  authPages: {
+    signInTitle: string;
+    signInBody: string;
+    signInButton: string;
+    registerTitle: string;
+    registerBody: string;
+    registerButton: string;
   };
   home: {
     metaTitle: string;
@@ -132,6 +140,14 @@ export const translations: Record<Language, Translations> = {
     footer: {
       tagline: "Supplier quality audits & sourcing risk consulting across Asia",
       rights: "All rights reserved.",
+    },
+    authPages: {
+      signInTitle: "Sign in",
+      signInBody: "Sign in securely through our authentication provider.",
+      signInButton: "Continue to sign in",
+      registerTitle: "Create your account",
+      registerBody: "Create your account securely through our authentication provider.",
+      registerButton: "Continue to sign up",
     },
     home: {
       metaTitle: "Supplier Quality Audits & Sourcing Risk Consulting in Asia",
@@ -294,6 +310,14 @@ export const translations: Record<Language, Translations> = {
       tagline: "Audits qualité fournisseurs et conseil en risque d'approvisionnement en Asie",
       rights: "Tous droits réservés.",
     },
+    authPages: {
+      signInTitle: "Se connecter",
+      signInBody: "Connectez-vous en toute sécurité via notre fournisseur d'authentification.",
+      signInButton: "Continuer vers la connexion",
+      registerTitle: "Créer votre compte",
+      registerBody: "Créez votre compte en toute sécurité via notre fournisseur d'authentification.",
+      registerButton: "Continuer vers l'inscription",
+    },
     home: {
       metaTitle: "Audits Qualité Fournisseurs & Conseil en Risque d'Approvisionnement en Asie",
       metaDescription:
@@ -448,6 +472,177 @@ export const translations: Record<Language, Translations> = {
         "Il a fondé LEANOVEX en 2014 pour apporter cette même combinaison de méthodologie rigoureuse et standardisée et d'expérience terrain aux entreprises qui sourcent et fabriquent en Asie. Il est auditeur interne certifié ISO 9001, et un fervent défenseur du Lean, de l'Agile et de la prise de décision fondée sur la donnée.",
       ctaTitle: "Face à un risque fournisseur ou industriel en Asie ?",
       ctaButton: "Planifier une consultation",
+    },
+  },
+  de: {
+    nav: {
+      about: "Über uns",
+      signIn: "Bereits Kunde? Anmelden",
+      welcomeBack: "Willkommen zurück,",
+      signOut: "Abmelden",
+    },
+    footer: {
+      tagline: "Lieferantenqualitätsaudits und Beschaffungsrisikoberatung in Asien",
+      rights: "Alle Rechte vorbehalten.",
+    },
+    authPages: {
+      signInTitle: "Anmelden",
+      signInBody: "Melden Sie sich sicher über unseren Authentifizierungsdienst an.",
+      signInButton: "Weiter zur Anmeldung",
+      registerTitle: "Konto erstellen",
+      registerBody: "Erstellen Sie Ihr Konto sicher über unseren Authentifizierungsdienst.",
+      registerButton: "Weiter zur Registrierung",
+    },
+    home: {
+      metaTitle: "Lieferantenqualitätsaudits & Beschaffungsrisikoberatung in Asien",
+      metaDescription:
+        "Unabhängige Lieferantenaudits, Werksinspektionen und Beschaffungsrisikomanagement in Asien. Über 20 Jahre Felderfahrung, mehr als 500 auditierte Werke. Vereinbaren Sie ein Beratungsgespräch.",
+      heroTitle: "Lieferantenrisiken in Asien beherrschen",
+      heroSubtitle:
+        "Ihr lokaler und unabhängiger Partner in Asien zur Reduzierung Ihrer Fertigungsrisiken",
+      scheduleConsultation: "Beratungsgespräch vereinbaren",
+      downloadGuide: "Kostenlosen Leitfaden herunterladen",
+      pillarsTitle: "Vier Säulen der Lieferantenrisikokontrolle",
+      pillarsSubtitle:
+        "Ein strukturierter Ansatz für den gesamten Lieferantenlebenszyklus - von der Auswahl bis zur Stabilisierung.",
+      years: "Über 20 Jahre",
+      yearsSub: "Felderfahrung in Asien",
+      factories: "Mehr als 500 Werke",
+      factoriesSub: "in ganz Asien auditiert",
+      trustedBy:
+        "Vertraut von Unternehmenseinkäufern, Sourcing-Managern, E-Commerce-Marken, Importeuren und Distributoren",
+      portfolioTitle: "Ausgewählte Projekte",
+      portfolioSubtitle: "Vertraut von führenden Marken und Herstellern",
+      ctaTitle: "Bereit, Ihre Lieferkette zu stärken?",
+    },
+    wheel: {
+      clickPillar: "Klicken Sie auf eine Säule, um Details anzuzeigen",
+    },
+    pillars: {
+      "supplier-selection": {
+        title: "Lieferantenauswahl",
+        tagline: "Vermeiden Sie die Wahl des falschen Lieferanten",
+        items: ["Werksprüfung vor Ort", "Unterstützung bei RFQs", "HSE-/ESG-Konformitätsprüfung"],
+      },
+      "production-readiness": {
+        title: "Produktionsbereitschaft",
+        tagline: "Sichern Sie einen erfolgreichen Produktionsanlauf",
+        items: [
+          "Lokale NPI-Unterstützung",
+          "Begleitung der Pilotproduktion",
+          "Run-at-Rate-Validierung",
+        ],
+      },
+      "monitoring-improvement": {
+        title: "Überwachung & Verbesserung",
+        tagline: "Erkennen Sie Risiken, bevor sie eskalieren",
+        items: ["Regelmäßige Lieferantenaudits", "KPI-Überwachung", "ESG-Prüfungen"],
+      },
+      "crisis-recovery": {
+        title: "Krise & Stabilisierung",
+        tagline: "Lösen Sie Lieferantenprobleme schnell",
+        items: [
+          "Ursachenanalyse",
+          "Unterstützung bei der Lieferantenstabilisierung",
+          "Überprüfung von Korrekturmaßnahmen",
+        ],
+      },
+    },
+    auditGuide: {
+      metaTitle: "Kostenloser Leitfaden: 10 Warnsignale beim Lieferantensourcing in Thailand",
+      metaDescription:
+        "Kostenlose Checkliste für Lieferantenaudits: 10 Warnsignale vor der Auswahl eines Werks in Thailand, basierend auf mehr als 500 Werksaudits in Asien.",
+      eyebrow: "Kostenloser Leitfaden für Qualitätsaudits",
+      title: "10 Warnsignale beim Sourcing von Lieferanten in Thailand",
+      subtitle:
+        "Ein kostenloser Qualitätsaudit-Leitfaden für Produktionsverantwortliche. Erkennen Sie Warnsignale, bevor sie Sie eine Lieferung, eine Kundenbeziehung oder Ihren Ruf kosten.",
+      years: "Über 20 Jahre",
+      yearsSub: "Felderfahrung in Asien",
+      factories: "Mehr als 500 Werke",
+      factoriesSub: "in Thailand auditiert",
+      getGuideCta: "Kostenlosen Leitfaden erhalten",
+      insideTitle: "Das erwartet Sie im Leitfaden",
+      insideSubtitle:
+        "Zehn Warnsignale aus Hunderten von Werksaudits, die Lieferantenrisiken sichtbar machen, bevor Sie eine Bestellung aufgeben.",
+      redFlags: [
+        "Unrealistische Lieferzeitversprechen",
+        "Widersprüchliche Produktionsaufzeichnungen",
+        "Übermäßige Untervergabe",
+        "Mangelhafte Kommunikation mit technischen Mitarbeitern",
+        "Kein dokumentierter Qualitätskontrollprozess",
+        "Der Eigentümer kümmert sich persönlich um alles",
+        "Keine Material- oder Chargenrückverfolgbarkeit",
+        "Blindes Einverständnis mit allen Anforderungen",
+        "Hohe Fluktuation bei den Bedienern",
+        "Drängen auf zu große Aufträge in kurzer Zeit",
+      ],
+      formTitle: "Kostenlosen Leitfaden anfordern",
+      formSubtitle: "Geben Sie Ihre Daten ein und wir senden den Leitfaden direkt an Ihr Postfach.",
+      fieldName: "Name",
+      fieldEmail: "E-Mail",
+      fieldCompany: "Unternehmen",
+      fieldPhone: "Telefon",
+      optional: "(optional)",
+      submitting: "Wird gesendet...",
+      submit: "Kostenlosen Leitfaden erhalten",
+      requiredError: "Bitte geben Sie Ihren Namen, Ihre E-Mail-Adresse und Ihr Unternehmen an.",
+      genericError: "Etwas ist schiefgelaufen. Bitte versuchen Sie es gleich noch einmal.",
+      successTitle: "Alles erledigt!",
+      successBody: "Prüfen Sie Ihr Postfach unter",
+      successBodyEnd: "Ihr kostenloser Leitfaden ist unterwegs.",
+      ctaTitle: "Bereit für ein professionelles Lieferantenaudit?",
+      ctaBody:
+        "Lassen Sie Ihr Lieferantennetzwerk von uns bewerten, damit Risiken erkannt werden, bevor daraus Probleme entstehen.",
+      ctaButton: "Beratungsgespräch vereinbaren",
+    },
+    contact: {
+      metaTitle: "Beratungsgespräch für ein Lieferantenaudit vereinbaren",
+      metaDescription:
+        "Sprechen Sie mit unseren Experten für Lieferantenqualität und Beschaffungsrisiken über Werksaudits, Lieferantenauswahl und Produktionsbereitschaft in Asien.",
+      title: "Beratungsgespräch vereinbaren",
+      subtitle:
+        "Erzählen Sie uns kurz von Ihrer Lieferkette. Wir melden uns innerhalb eines Werktags bei Ihnen.",
+      fieldName: "Name",
+      fieldEmail: "E-Mail",
+      fieldCompany: "Unternehmen",
+      fieldMessage: "Nachricht",
+      messagePlaceholder: "Vor welchen Herausforderungen stehen Sie bei Ihren Lieferanten?",
+      submitting: "Wird gesendet...",
+      submit: "Beratung anfragen",
+      requiredError: "Bitte füllen Sie alle Felder aus.",
+      genericError: "Etwas ist schiefgelaufen. Bitte versuchen Sie es gleich noch einmal.",
+      successTitle: "Nachricht erhalten",
+      successBody: "Vielen Dank,",
+      successBodyMid: "Wir haben eine Bestätigung gesendet an",
+      successBodyEnd: "und melden uns in Kürze bei Ihnen.",
+    },
+    portfolio: {
+      back: "Zurück zum Portfolio",
+      challenge: "Die Herausforderung",
+      approach: "Unser Ansatz",
+      results: "Ergebnisse",
+      ctaTitle: "Stehen Sie vor ähnlichen Lieferantenrisiken?",
+      ctaButton: "Beratungsgespräch vereinbaren",
+      comingSoon: "Projektbeschreibung folgt in Kürze.",
+    },
+    testimonials: {
+      title: "Was unsere Kunden sagen",
+      subtitle: "Rückmeldungen der Teams, mit denen wir zusammengearbeitet haben.",
+    },
+    about: {
+      metaTitle: "Über den Gründer",
+      metaDescription:
+        "Antoine Guilbaud, Gründer von LEANOVEX: 20 Jahre Führungserfahrung in Fertigung und Betrieb in Europa und Südostasien.",
+      name: "Antoine Guilbaud",
+      role: "Gründer & Berater, LEANOVEX",
+      paragraph1:
+        "Antoine Guilbaud ist eine erfahrene Führungskraft in Fertigung und Betrieb mit 20 Jahren Erfahrung in der Steuerung komplexer Werkslandschaften in Europa und Südostasien. Seine Tätigkeit umfasst die Automobil-, Luftfahrt-, Elektronik-, Medizintechnik- und Konsumgüterindustrie - stets mit demselben Ziel: Produktionsanläufe skalieren, Qualität stabilisieren und die Lücke zwischen technischen Anforderungen und Fertigungsumsetzung schließen.",
+      paragraph2:
+        "In zwei Jahrzehnten entwickelte er Montageprozesse für ein neues Automobilwerk, leitete Lean-Manufacturing-Verbesserungen in einem großen Flugzeugprogramm, verantwortete Engineering- und Qualitätssysteme eines großen Elektronikwerks, verlagerte eine Medizintechnik-Produktionslinie in ein neues Werk und leitete Fertigungsqualität sowie Neuprodukteinführungen für einen globalen Hersteller von Unterhaltungselektronik in mehreren Werken Südostasiens.",
+      paragraph3:
+        "2014 gründete er LEANOVEX, um Unternehmen, die in Asien beschaffen und produzieren, dieselbe Verbindung aus rigoroser, standardisierter Methodik und praktischer Werkserfahrung anzubieten. Er ist zertifizierter interner Auditor nach ISO 9001 und ein überzeugter Verfechter von Lean, Agile und datenbasierten Entscheidungen.",
+      ctaTitle: "Lieferanten- oder Fertigungsrisiken in Asien?",
+      ctaButton: "Beratungsgespräch vereinbaren",
     },
   },
 };

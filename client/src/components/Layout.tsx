@@ -1,8 +1,10 @@
 import { Outlet } from "react-router-dom";
 import { useAuth } from "../context/useAuth";
+import { useLanguage } from "../context/useLanguage";
 
 export const Layout = () => {
   const { user, logout } = useAuth();
+  const { t } = useLanguage();
 
   return (
     <div className="min-h-screen bg-slate-50">
@@ -16,7 +18,7 @@ export const Layout = () => {
                 onClick={logout}
                 className="rounded-md border border-slate-300 px-3 py-1.5 hover:bg-slate-100"
               >
-                Sign out
+                {t.nav.signOut}
               </button>
             </div>
           )}

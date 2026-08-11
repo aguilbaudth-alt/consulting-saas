@@ -11,11 +11,11 @@ import { Login } from "./pages/Login";
 import { PortfolioProject } from "./pages/PortfolioProject";
 import { Register } from "./pages/Register";
 
-const VALID_LANGS = ["en", "fr"];
+const VALID_LANGS = ["en", "fr", "de"];
 
 const RootRedirect = () => {
   const stored = typeof window !== "undefined" ? window.localStorage.getItem(LANG_STORAGE_KEY) : null;
-  const lang = stored === "fr" ? "fr" : "en";
+  const lang = stored === "fr" || stored === "de" ? stored : "en";
   return <Navigate to={`/${lang}`} replace />;
 };
 

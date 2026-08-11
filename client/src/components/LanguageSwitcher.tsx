@@ -25,6 +25,16 @@ export const LanguageSwitcher = () => {
       >
         FR
       </button>
+      <button
+        type="button"
+        onClick={() => setLanguage("de")}
+        aria-pressed={language === "de"}
+        className={`rounded-full px-2.5 py-1 transition ${
+          language === "de" ? "bg-blue-950 text-white" : "text-slate-500 hover:text-blue-900"
+        }`}
+      >
+        DE
+      </button>
     </div>
   );
 };

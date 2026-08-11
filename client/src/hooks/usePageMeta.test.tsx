@@ -38,5 +38,23 @@ describe("usePageMeta", () => {
       "href",
       "https://www.leanovex.com/fr/contact",
     );
+    expect(document.querySelector('link[rel="alternate"][hreflang="de"]')).toHaveAttribute(
+      "href",
+      "https://www.leanovex.com/de/contact",
+    );
+  });
+
+  it("uses German canonical metadata on German routes", () => {
+    render(
+      <MemoryRouter initialEntries={["/de/audit-guide"]}>
+        <MetaProbe title="Leitfaden" description="Deutsche Beschreibung" />
+      </MemoryRouter>,
+    );
+
+    expect(document.documentElement.lang).toBe("de");
+    expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      "https://www.leanovex.com/de/audit-guide",
+    );
   });
 });

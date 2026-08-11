@@ -54,4 +54,18 @@ describe("LanguageProvider", () => {
       "/fr/portfolio/example?source=test#details",
     );
   });
+
+  it("supports German routes and persists the selected language", () => {
+    render(
+      <MemoryRouter initialEntries={["/de/about"]}>
+        <LanguageProvider>
+          <LanguageProbe />
+        </LanguageProvider>
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByTestId("language")).toHaveTextContent("de");
+    expect(window.localStorage.getItem(LANG_STORAGE_KEY)).toBe("de");
+    expect(document.documentElement.lang).toBe("de");
+  });
 });

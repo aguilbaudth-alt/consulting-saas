@@ -5,7 +5,7 @@ interface LeadPayload {
   phone?: string;
   message?: string;
   source: "audit-guide" | "contact";
-  lang?: "en" | "fr";
+  lang?: "en" | "fr" | "de";
 }
 
 /**
