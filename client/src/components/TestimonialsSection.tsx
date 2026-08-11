@@ -2,11 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "../context/useLanguage";
 import type { Language } from "../i18n/translations";
 import { TESTIMONIALS } from "../data/testimonials";
+import { advanceTestimonialOffset } from "./testimonialScroll";
 
 const resolveName = (name: string | { en: string; fr: string }, language: Language) =>
   typeof name === "string" ? name : name[language];
-
-const SPEED_PX_PER_SEC = 30;
 
 const Avatar = ({ name, photo }: { name: string; photo: string }) => {
   const [failed, setFailed] = useState(false);
@@ -57,7 +56,7 @@ export const TestimonialsSection = () => {
       const el = trackRef.current;
       if (el) {
         if (!pausedRef.current) {
-          offsetRef.current += (SPEED_PX_PER_SEC * dt) / 1000;
+          offsetRef.current = advanceTestimonialOffset(offsetRef.current, dt);
         }
         const singleSetWidth = el.scrollWidth / 2;
         if (singleSetWidth > 0) {
