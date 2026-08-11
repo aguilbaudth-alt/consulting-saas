@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
 import type { Language } from "../i18n/translations";
 import { TESTIMONIALS } from "../data/testimonials";
 

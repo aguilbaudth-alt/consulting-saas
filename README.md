@@ -1,103 +1,157 @@
-# Consulting SaaS
+# LEANOVEX Consulting
 
-Full-stack starter for a consulting platform: React (TypeScript + Tailwind) frontend, Express (TypeScript) backend, PostgreSQL via Prisma, JWT-based authentication with refresh-token rotation.
+Bilingual consulting website for LEANOVEX, with a React marketing frontend, Auth0 authentication screens, lead capture through Google Apps Script, and a separate Express/PostgreSQL backend retained in the repository.
 
-## Stack
+## Current architecture
 
-- **Frontend**: React 18, TypeScript, Vite, Tailwind CSS, React Router
-- **Backend**: Express, TypeScript, Prisma ORM
-- **Database**: PostgreSQL
-- **Auth**: JWT access tokens (in-memory on the client) + httpOnly refresh-token cookies, rotated on every refresh
+### Public website (`client`)
+
+- React 18, TypeScript, Vite, and Tailwind CSS
+- English and French routes with React Router
+- Marketing pages, portfolio, testimonials, contact form, and supplier audit guide
+- Auth0 for the login and registration screens
+- Google Apps Script for the contact and guide-request forms
+
+The public forms currently submit directly to the URL configured in `VITE_GOOGLE_SCRIPT_URL`. They do not call the Express lead routes.
+
+### API (`server`)
+
+- Express and TypeScript
+- PostgreSQL through Prisma
+- JWT access tokens and rotating refresh tokens
+- User, authentication, and lead routes
+- Gmail delivery through Nodemailer
+
+This API remains functional code, but the current frontend uses Auth0 for authentication and Google Apps Script for lead capture. Confirm the intended long-term architecture before extending either implementation.
+
+### Google Apps Script (`google-apps-script`)
+
+`google-apps-script/Code.gs` contains the separately deployed Web App used by the public forms. It writes leads to a Google Sheet and sends acknowledgement and notification emails.
+
+Updating this file in Git does not update the deployed script. Google Apps Script must be versioned and deployed separately.
 
 ## Prerequisites
 
-- Node.js 20+ and npm
-- Docker (for local PostgreSQL), or a PostgreSQL 16 instance you manage yourself
+- Node.js 20 or newer
+- npm
+- Docker, when running the PostgreSQL backend locally
+- Local environment files based on the tracked `.env.example` files
 
-## Getting started
+## Installation
 
-1. Install dependencies (from the repo root — this is an npm workspaces monorepo):
+From the repository root:
 
-   ```bash
-   npm install
-   ```
+```bash
+npm ci
+```
 
-2. Start PostgreSQL locally:
+Use `npm install` instead when intentionally changing dependencies or updating `package-lock.json`.
 
-   ```bash
-   docker compose up -d
-   ```
+Create local environment files only if they do not already exist:
 
-3. Configure environment variables:
+```bash
+cp client/.env.example client/.env
+cp server/.env.example server/.env
+```
 
-   ```bash
-   cp server/.env.example server/.env
-   cp client/.env.example client/.env
-   ```
+Never commit `.env` files. Values prefixed with `VITE_` are embedded in the browser bundle and must not be treated as secrets.
 
-   Edit `server/.env` and replace `JWT_ACCESS_SECRET` / `JWT_REFRESH_SECRET` with strong random values, e.g.:
+## Running the public website
 
-   ```bash
-   openssl rand -base64 48
-   ```
+To run only the React site:
 
-4. Run the database migrations:
+```bash
+npm run dev -w client
+```
 
-   ```bash
-   npm run db:migrate
-   ```
+The site is available at <http://localhost:5173>.
 
-5. Start both apps in dev mode:
+The login and registration screens require valid Auth0 settings. Form submissions use the configured Google Apps Script endpoint and can create real lead records and send emails, so avoid submitting test data against a production endpoint.
 
-   ```bash
-   npm run dev
-   ```
+## Running the full stack locally
 
-   - API: http://localhost:4000
-   - Web app: http://localhost:5173 (proxies `/api` to the backend)
+Start PostgreSQL:
+
+```bash
+docker compose up -d
+```
+
+Before applying migrations, confirm that `DATABASE_URL` points to a disposable local development database. Then run:
+
+```bash
+npm run db:migrate
+npm run dev
+```
+
+Local services:
+
+- API: <http://localhost:4000>
+- API health check: <http://localhost:4000/api/health>
+- Website: <http://localhost:5173>
+
+The Vite configuration does not currently proxy `/api` to the backend. The public frontend also does not currently depend on the Express API.
 
 ## Project structure
 
-```
+```text
 consulting-saas/
-├── client/            # React + TypeScript + Tailwind (Vite)
-│   └── src/
-│       ├── api/       # Axios instance with auth-refresh interceptor
-│       ├── context/   # AuthContext (session state, login/register/logout)
-│       ├── components/ # Layout, ProtectedRoute
-│       └── pages/      # Login, Register, Dashboard
-├── server/            # Express + TypeScript API
-│   ├── prisma/        # Prisma schema (User, RefreshToken)
-│   └── src/
-│       ├── routes/       # Route definitions
-│       ├── controllers/  # Request handlers
-│       ├── services/     # Auth + token business logic
-│       ├── middleware/   # requireAuth, error handling, validation
-│       └── config/       # Env parsing (zod-validated)
-└── docker-compose.yml # Local PostgreSQL
+├── client/               React/Vite public website
+│   ├── public/           Static images, sitemap, robots.txt, and PDF guides
+│   └── src/              Pages, components, translations, Auth0, and lead client
+├── server/               Express/Prisma API
+│   ├── prisma/           PostgreSQL schema and migrations
+│   └── src/              Routes, controllers, services, and middleware
+├── google-apps-script/   Separately deployed lead-capture Web App
+├── docker-compose.yml    Local PostgreSQL 16 service
+└── AGENTS.md             Repository working and safety instructions
 ```
 
-## Authentication flow
+## Quality checks
 
-- `POST /api/auth/register` / `POST /api/auth/login` return a short-lived JWT access token in the response body and set an httpOnly `refreshToken` cookie (scoped to `/api/auth`).
-- The client keeps the access token in memory only (never in `localStorage`) and attaches it as `Authorization: Bearer <token>`.
-- On a 401, the API client automatically calls `POST /api/auth/refresh`, which validates the refresh token, revokes it, and issues a new access/refresh pair (rotation) — then retries the original request once.
-- `POST /api/auth/logout` revokes the current refresh token and clears the cookie.
-- Passwords are hashed with bcrypt (12 salt rounds); refresh tokens are stored hashed (SHA-256) in Postgres, never in plaintext.
+```bash
+npm run lint
+npm test
+npm run build
+```
 
-## Useful commands
+The frontend tests run with Vitest, Testing Library, and jsdom. TypeScript validation is included in the builds. The server build also runs `prisma generate`.
 
-| Command | Description |
+## Database commands
+
+| Command | Purpose |
 | --- | --- |
-| `npm run dev` | Run backend + frontend concurrently |
-| `npm run build` | Build both workspaces for production |
-| `npm run lint` | Lint both workspaces |
-| `npm run db:migrate` | Run Prisma migrations (dev) |
+| `npm run db:migrate` | Apply or create migrations in development with `prisma migrate dev` |
 | `npm run db:studio` | Open Prisma Studio |
+| `npm run db:deploy -w server` | Apply existing migrations in production or CI |
 
-## Production notes
+Do not run migration commands until the target database has been verified.
 
-- Set `NODE_ENV=production` and serve the built `client/dist` behind a static host or reverse proxy (e.g. Nginx) in front of the API.
-- Terminate TLS in front of the API so the `secure` cookie flag (enabled automatically in production) takes effect.
-- Run `npm run db:deploy` (via `prisma migrate deploy`) instead of `db:migrate` in production/CI — it applies existing migrations without prompting or generating new ones.
-- Put the API behind a process manager (pm2, systemd) or a container orchestrator; it reads all configuration from environment variables.
+## Deployment
+
+### Frontend
+
+`client/vercel.json` configures a Vercel static deployment:
+
+- install command: `npm install`
+- build command: `npm run build`
+- output directory: `dist`
+- SPA rewrites to `index.html`
+
+The Vercel project should use `client` as its root directory. The repository does not record which branch or domain is connected, so treat pushes to the production branch—especially `main`—as potentially deployable.
+
+### Google Apps Script
+
+Deploy `google-apps-script/Code.gs` manually from the Google Sheet's Apps Script project. Editing the repository alone has no effect on the live Web App.
+
+### Express API
+
+No production hosting or continuous-deployment configuration for the Express server is currently stored in this repository.
+
+## Security notes
+
+- Never commit or print `.env` values, credentials, tokens, or private keys.
+- Auth0 SPA identifiers and all `VITE_*` values are visible to browser users.
+- Do not submit forms during routine local checks if they point to the production Apps Script deployment.
+- Do not run Prisma migrations against an unverified database.
+- Do not commit or push without checking whether the target branch triggers Vercel.
+- Local `.claude/settings.local.json` is ignored and may contain machine-specific command history; keep it local.
