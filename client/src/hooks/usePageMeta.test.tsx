@@ -15,10 +15,7 @@ beforeEach(() => {
 describe("usePageMeta", () => {
   it("updates localized metadata and alternate links", () => {
     render(
-      <MemoryRouter
-        initialEntries={["/fr/contact"]}
-        future={{ v7_relativeSplatPath: true, v7_startTransition: true }}
-      >
+      <MemoryRouter initialEntries={["/fr/contact"]}>
         <MetaProbe title="Contact" description="Description française" />
       </MemoryRouter>,
     );

@@ -26,10 +26,7 @@ const LanguageProbe = () => {
 describe("LanguageProvider", () => {
   it("derives the language from the URL and persists it", () => {
     render(
-      <MemoryRouter
-        initialEntries={["/fr/contact"]}
-        future={{ v7_relativeSplatPath: true, v7_startTransition: true }}
-      >
+      <MemoryRouter initialEntries={["/fr/contact"]}>
         <LanguageProvider>
           <LanguageProbe />
         </LanguageProvider>
@@ -43,10 +40,7 @@ describe("LanguageProvider", () => {
 
   it("changes language while preserving the route, query, and hash", () => {
     render(
-      <MemoryRouter
-        initialEntries={["/en/portfolio/example?source=test#details"]}
-        future={{ v7_relativeSplatPath: true, v7_startTransition: true }}
-      >
+      <MemoryRouter initialEntries={["/en/portfolio/example?source=test#details"]}>
         <LanguageProvider>
           <LanguageProbe />
         </LanguageProvider>
