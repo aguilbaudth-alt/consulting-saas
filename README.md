@@ -32,7 +32,7 @@ Updating this file in Git does not update the deployed script. Google Apps Scrip
 
 ## Prerequisites
 
-- Node.js 20 or newer
+- Node.js 20.19 or newer
 - npm
 - Docker, when running the PostgreSQL backend locally
 - Local environment files based on the tracked `.env.example` files
