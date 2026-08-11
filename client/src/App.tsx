@@ -2,7 +2,7 @@ import { Navigate, Route, Routes, useParams } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { MarketingLayout } from "./components/MarketingLayout";
 import { ScrollToTop } from "./components/ScrollToTop";
-import { LANG_STORAGE_KEY } from "./context/LanguageContext";
+import { LANG_STORAGE_KEY } from "./context/useLanguage";
 import { About } from "./pages/About";
 import { AuditGuide } from "./pages/AuditGuide";
 import { Contact } from "./pages/Contact";

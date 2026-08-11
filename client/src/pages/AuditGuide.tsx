@@ -1,7 +1,7 @@
 import { FormEvent, useState } from "react";
 import { Link } from "react-router-dom";
 import { submitLead } from "../api/leads";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
 import { usePageMeta } from "../hooks/usePageMeta";
 
 interface FormState {

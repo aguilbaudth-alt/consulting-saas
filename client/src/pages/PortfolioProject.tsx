@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from "react-router-dom";
-import { useLanguage } from "../context/LanguageContext";
+import { useLanguage } from "../context/useLanguage";
 import { PORTFOLIO_PROJECTS } from "../data/portfolio";
 import { usePageMeta } from "../hooks/usePageMeta";
 

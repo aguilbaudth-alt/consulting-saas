@@ -1,17 +1,8 @@
-import { createContext, ReactNode, useContext, useEffect } from "react";
+import { ReactNode, useEffect } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { Language, Translations, translations } from "../i18n/translations";
-
-export const LANG_STORAGE_KEY = "leanovex_lang";
+import { Language, translations } from "../i18n/translations";
+import { LANG_STORAGE_KEY, LanguageContext } from "./useLanguage";
 const DEFAULT_LANGUAGE: Language = "en";
-
-interface LanguageContextValue {
-  language: Language;
-  setLanguage: (lang: Language) => void;
-  t: Translations;
-}
-
-const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
 
 const detectLangFromPath = (pathname: string): Language | null => {
   const match = pathname.match(/^\/(en|fr)(?:\/|$)/);
@@ -41,10 +32,4 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
       {children}
     </LanguageContext.Provider>
   );
-};
-
-export const useLanguage = () => {
-  const ctx = useContext(LanguageContext);
-  if (!ctx) throw new Error("useLanguage must be used within a LanguageProvider");
-  return ctx;
 };
