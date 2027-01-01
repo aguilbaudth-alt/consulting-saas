@@ -13,6 +13,7 @@ interface MarketingCopy {
   heroBody: string;
   heroImageAlt: string;
   heroImageCaption: string;
+  heroImageDescription: string;
   discuss: string;
   explore: string;
   proof: [string, string, string];
@@ -52,6 +53,7 @@ export const marketing: Record<Language, MarketingCopy> = {
     heroBody: "From supplier qualification to production recovery, LEANOVEX helps you solve operational challenges locally, without the need to build a permanent regional team.",
     heroImageAlt: "Reconstructed Kanban board showing the first article inspection (FAI) workflow",
     heroImageCaption: "Kanban board — Driessen project, FAI process",
+    heroImageDescription: "Visual tracking of project status, workload and bottlenecks to reduce lead times.",
     discuss: "Discuss your project",
     explore: "Explore our expertise",
     proof: ["20 years of industrial experience", "Former Director of Engineering & Quality Asia", "Based in Southeast Asia"],
@@ -103,6 +105,7 @@ export const marketing: Record<Language, MarketingCopy> = {
     heroBody: "De la qualification des fournisseurs au redressement de la production, LEANOVEX vous aide à résoudre vos défis opérationnels localement, sans devoir constituer une équipe régionale permanente.",
     heroImageAlt: "Tableau Kanban reconstitué illustrant le processus de contrôle du premier article (FAI)",
     heroImageCaption: "Tableau Kanban — projet Driessen, processus FAI",
+    heroImageDescription: "Suivi visuel des projets, de la charge et des blocages pour réduire les délais.",
     discuss: "Discutons de votre projet",
     explore: "Découvrir notre expertise",
     proof: ["20 ans d’expérience industrielle", "Ancien directeur Engineering & Quality Asia", "Basé en Asie du Sud-Est"],
@@ -154,6 +157,7 @@ export const marketing: Record<Language, MarketingCopy> = {
     heroBody: "Von der Lieferantenqualifizierung bis zur Produktionsstabilisierung hilft Ihnen LEANOVEX, operative Herausforderungen vor Ort zu lösen, ohne ein dauerhaftes regionales Team aufbauen zu müssen.",
     heroImageAlt: "Rekonstruierte Kanban-Tafel zur Veranschaulichung der Erstbemusterung (FAI)",
     heroImageCaption: "Kanban-Tafel — Driessen-Projekt, FAI-Prozess",
+    heroImageDescription: "Visueller Überblick über Projektstatus, Auslastung und Engpässe zur Verkürzung der Durchlaufzeiten.",
     discuss: "Ihr Projekt besprechen",
     explore: "Unsere Expertise entdecken",
     proof: ["20 Jahre Industrieerfahrung", "Ehemaliger Director of Engineering & Quality Asia", "Ansässig in Südostasien"],

@@ -34,7 +34,7 @@ export const Home = () => {
           </div>
           <figure className="overflow-hidden rounded-2xl border border-white/20 bg-blue-950/45 shadow-xl">
             <img src="/images/kanban-fai-reconstruction.webp" alt={copy.heroImageAlt} className="h-auto w-full object-contain" width="1754" height="897" />
-            <figcaption className="px-4 py-3 text-sm text-blue-100">{copy.heroImageCaption}</figcaption>
+            <figcaption className="px-4 py-3 text-sm text-blue-100"><span className="block font-semibold">{copy.heroImageCaption}</span><span className="mt-1 block text-blue-200">{copy.heroImageDescription}</span></figcaption>
           </figure>
         </div>
       </section>
