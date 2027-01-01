@@ -31,7 +31,7 @@ export const MarketingLayout = () => {
     <div className="min-h-screen bg-white text-slate-900">
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4">
-          <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="text-base font-bold tracking-tight text-blue-950 sm:text-lg">LEANOVEX <span className="font-medium">Consulting</span></Link>
+          <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="shrink-0"><img src="/leanovex-logo.svg" alt="LEANOVEX Consulting" width={448} height={104} className="h-auto w-40 sm:w-52" /></Link>
           <nav className="hidden items-center gap-4 xl:flex">
             {routes.map((route) => <Link key={route.to} to={route.to} className="text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
           </nav>
@@ -58,7 +58,7 @@ export const MarketingLayout = () => {
       <main><Outlet /></main>
       <footer className="bg-slate-950 py-10 text-slate-400">
         <div className="mx-auto max-w-6xl px-6 text-center text-sm">
-          <p className="font-semibold text-slate-200">LEANOVEX Consulting</p>
+          <Link to={`/${language}`} className="inline-block"><img src="/leanovex-logo-dark.svg" alt="LEANOVEX Consulting" width={448} height={104} className="h-auto w-56" /></Link>
           <p className="mt-2">{copy.footer}</p>
           <nav className="mt-5 flex flex-wrap justify-center gap-5">
             {routes.map((route) => <Link key={route.to} to={route.to} className="text-slate-200 hover:text-white">{route.label}</Link>)}

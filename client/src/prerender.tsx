@@ -10,7 +10,7 @@ import { PORTFOLIO_PROJECTS } from "./data/portfolio";
 
 const languages: Language[] = ["en", "fr", "de"];
 const site = "https://www.leanovex.com";
-const org = { "@type": "Organization", "@id": `${site}/#organization`, name: "LEANOVEX Consulting", url: site, founder: { "@id": `${site}/#antoine-guilbaud` }, areaServed: "Asia" };
+const org = { "@type": "Organization", "@id": `${site}/#organization`, name: "LEANOVEX Consulting", url: site, logo: `${site}/leanovex-symbol.png`, founder: { "@id": `${site}/#antoine-guilbaud` }, areaServed: "Asia" };
 const person = { "@type": "Person", "@id": `${site}/#antoine-guilbaud`, name: "Antoine Guilbaud", url: `${site}/en/about`, image: `${site}/about/antoine-guilbaud.jpg`, jobTitle: "Founder & Consultant", sameAs: ["https://www.linkedin.com/in/guilbaudantoine/"], worksFor: { "@id": org["@id"] } };
 
 export function pages() {
