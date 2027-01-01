@@ -225,18 +225,30 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     },
     "results": {
       "en": [
+        "Reduced annual quality and production incidents from 200 to fewer than 80 (more than 60% reduction over eight years)",
+        "Approximately tripled supplier autonomy over eight years",
+        "Reduced delivery delays to about one-third of their initial level",
+        "Reduced average incident resolution time from 21 days to around 15 days (approximately 29%)",
         "Provided a local engineering and quality interface between European teams and Asian manufacturing partners",
         "Supported industrialization and introduction of new connected-device products and manufacturing processes",
         "Coordinated regional supplier quality, delivery performance and technical development",
         "Led a cross-cultural regional organisation combining technical, people and operational responsibilities"
       ],
       "fr": [
+        "Réduction des incidents qualité et production de 200 à moins de 80 par an (plus de 60 % en huit ans)",
+        "Autonomie des fournisseurs multipliée par environ trois en huit ans",
+        "Nombre de retards de livraison divisé par trois environ",
+        "Réduction du délai moyen de résolution des incidents de 21 jours à environ 15 jours (près de 29 %)",
         "Relais technique et qualité local entre les équipes européennes et les partenaires de fabrication asiatiques",
         "Accompagnement de l’industrialisation et de l’introduction de nouveaux produits connectés et procédés de fabrication",
         "Coordination régionale de la qualité fournisseurs, des performances de livraison et du développement technique",
         "Direction d’une organisation régionale multiculturelle intégrant responsabilités techniques, humaines et opérationnelles"
       ],
       "de": [
+        "Senkung der jährlichen Qualitäts- und Produktionsvorfälle von 200 auf unter 80 (mehr als 60 % in acht Jahren)",
+        "Lieferantenautonomie innerhalb von acht Jahren etwa verdreifacht",
+        "Anzahl der Lieferverzögerungen auf etwa ein Drittel reduziert",
+        "Durchschnittliche Dauer der Vorfallbehebung von 21 auf rund 15 Tage verkürzt (etwa 29 %)",
         "Lokale Schnittstelle für Engineering und Qualität zwischen europäischen Teams und asiatischen Fertigungspartnern",
         "Begleitung der Industrialisierung und Einführung neuer vernetzter Produkte und Fertigungsprozesse",
         "Regionale Koordination von Lieferantenqualität, Lieferleistung und technischer Entwicklung",
