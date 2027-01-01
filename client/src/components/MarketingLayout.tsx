@@ -30,9 +30,9 @@ export const MarketingLayout = () => {
   return (
     <div className="min-h-screen bg-white text-slate-900">
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4 min-[1100px]:flex-nowrap">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4 min-[1100px]:flex-nowrap">
           <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="shrink-0"><img src="/leanovex-logo.svg" alt="LEANOVEX Consulting" width={448} height={104} className="h-auto w-40 sm:w-52" /></Link>
-          <nav className="hidden shrink-0 items-center gap-3 min-[1100px]:flex">
+          <nav className="hidden shrink-0 items-center gap-4 min-[1100px]:flex xl:gap-5">
             {routes.map((route) => <Link key={route.to} to={route.to} className="whitespace-nowrap text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
           </nav>
           <div className="hidden shrink-0 items-center gap-3 min-[1100px]:flex">
