@@ -5,6 +5,7 @@ import { LanguageContext } from "./context/useLanguage";
 import { translations } from "./i18n/translations";
 import type { Language } from "./i18n/translations";
 import { marketing } from "./i18n/marketing";
+import { leadership } from "./i18n/leadership";
 import { expertise, resourceSlugs, serviceSlugs } from "./i18n/expertise";
 import { PORTFOLIO_PROJECTS } from "./data/portfolio";
 
@@ -37,6 +38,7 @@ export function pages() {
     add("", t.home.metaTitle, m.heroSubtitle);
     add("/about", `${t.about.name} | ${t.about.role}`, t.about.metaDescription);
     add("/contact", m.discuss, m.contactSubtitle);
+    add("/leadership", leadership[language].title, leadership[language].meta);
     add("/audit-guide", t.auditGuide.metaTitle, t.auditGuide.metaDescription);
     for (const [i, slug] of serviceSlugs.entries()) {
       const service = m.services[i];

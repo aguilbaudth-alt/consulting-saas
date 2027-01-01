@@ -12,6 +12,7 @@ export const MarketingLayout = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const routes = [
     { to: `/${language}#services`, label: copy.nav.services },
+    { to: `/${language}/leadership`, label: language === "de" ? "Führung" : "Leadership" },
     { to: `/${language}#portfolio`, label: copy.nav.projects },
     { to: `/${language}/resources`, label: copy.nav.resources },
     { to: `/${language}/about`, label: copy.nav.about },
@@ -32,7 +33,7 @@ export const MarketingLayout = () => {
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4 min-[1100px]:flex-nowrap">
           <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="shrink-0"><img src="/leanovex-logo.svg" alt="LEANOVEX Consulting" width={448} height={104} className="h-auto w-40 sm:w-52" /></Link>
-          <nav className="hidden shrink-0 items-center gap-4 min-[1100px]:flex xl:gap-5">
+          <nav className="hidden shrink-0 items-center gap-3 min-[1100px]:flex xl:gap-4">
             {routes.map((route) => <Link key={route.to} to={route.to} className="whitespace-nowrap text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
           </nav>
           <div className="hidden shrink-0 items-center gap-3 min-[1100px]:flex">

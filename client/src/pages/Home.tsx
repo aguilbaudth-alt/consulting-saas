@@ -7,6 +7,7 @@ import { PORTFOLIO_PROJECTS } from "../data/portfolio";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { marketing } from "../i18n/marketing";
 import { expertise, resourceSlugs, serviceSlugs } from "../i18n/expertise";
+import { LeadershipBlock } from "./Leadership";
 
 export const Home = () => {
   const { user } = useAuth();
@@ -65,6 +66,7 @@ export const Home = () => {
           ))}
         </div>
       </section>
+      <LeadershipBlock />
       <section className="bg-slate-50 py-14 sm:py-16">
         <div className="mx-auto grid max-w-6xl gap-8 px-6 md:grid-cols-[0.85fr_1.15fr]">
           <div>
