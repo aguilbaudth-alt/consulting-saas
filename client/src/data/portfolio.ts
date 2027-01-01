@@ -146,6 +146,31 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     slug: "cobra-advanced-composites",
     name: "Cobra Advanced Composites",
     logo: "/logos/cobra-advanced-composites.png",
+    sector: {
+      en: "Premium automotive & motorcycle composites — paint process improvement study",
+      fr: "Composites automobiles et motos haut de gamme – étude d’amélioration du processus de peinture",
+      de: "Premium-Automobil- und Motorradverbundwerkstoffe – Studie zur Verbesserung des Lackierprozesses",
+    },
+    summary: {
+      en: "A process improvement study for Cobra Advanced Composites in Thailand, focusing on the painting of premium composite components for the automotive and motorcycle industries.",
+      fr: "Étude d’amélioration du processus de peinture de pièces composites haut de gamme pour les secteurs automobile et moto, réalisée pour Cobra Advanced Composites en Thaïlande.",
+      de: "Studie zur Verbesserung des Lackierprozesses hochwertiger Verbundbauteile für die Automobil- und Motorradindustrie bei Cobra Advanced Composites in Thailand.",
+    },
+    challenge: {
+      en: "Cobra Advanced Composites manufactures lightweight carbon-fibre components for premium cars and motorcycles, including exterior and interior parts with demanding surface-finish requirements. The challenge was to assess opportunities to improve the painting process while preserving the visual quality and repeatability expected in this market.",
+      fr: "Cobra Advanced Composites fabrique des composants légers en fibre de carbone pour les voitures et motos haut de gamme, notamment des pièces intérieures et extérieures soumises à des exigences élevées de finition. L’enjeu était d’étudier les possibilités d’amélioration du processus de peinture tout en préservant la qualité visuelle et la répétabilité attendues sur ce marché.",
+      de: "Cobra Advanced Composites fertigt leichte Carbonfaserbauteile für hochwertige Automobile und Motorräder, darunter Innen- und Außenbauteile mit hohen Anforderungen an die Oberflächenqualität. Ziel war es, Verbesserungspotenziale im Lackierprozess zu untersuchen, ohne die erwartete optische Qualität und Wiederholbarkeit zu beeinträchtigen.",
+    },
+    approach: {
+      en: "The assignment consisted of studying the existing paint process and assessing potential improvements. In this type of production, surface preparation, process consistency and finish quality are closely linked to rework and manufacturing efficiency. The study was intended to provide a technical basis for evaluating improvement options and planning subsequent implementation.",
+      fr: "La mission consistait à étudier le processus de peinture existant et à examiner les pistes d’amélioration. Dans ce type de production, la préparation des surfaces, la régularité du procédé et la qualité de finition sont étroitement liées aux retouches et à l’efficacité industrielle. L’étude visait à fournir une base technique pour évaluer les options d’amélioration et préparer leur éventuelle mise en œuvre.",
+      de: "Der Auftrag bestand darin, den bestehenden Lackierprozess zu untersuchen und mögliche Verbesserungen zu bewerten. Bei dieser Art der Fertigung stehen Oberflächenvorbereitung, Prozesskonstanz und Finishqualität in engem Zusammenhang mit Nacharbeit und Fertigungseffizienz. Die Studie sollte eine technische Grundlage zur Bewertung der Verbesserungsmöglichkeiten und zur Planung einer möglichen späteren Umsetzung liefern.",
+    },
+    results: {
+      en: ["Completion of the paint process improvement study", "Technical basis for evaluating opportunities to improve process repeatability, surface quality and manufacturing efficiency", "Implementation was not part of the assignment; subsequent operational results were not verified"],
+      fr: ["Réalisation de l’étude d’amélioration du processus de peinture", "Base technique pour évaluer les pistes d’amélioration de la répétabilité du procédé, de la qualité de finition et de l’efficacité industrielle", "La mise en œuvre ne faisait pas partie de la mission ; les résultats opérationnels ultérieurs n’ont pas été vérifiés"],
+      de: ["Abschluss der Studie zur Verbesserung des Lackierprozesses", "Technische Grundlage zur Bewertung von Verbesserungsmöglichkeiten bei Prozesswiederholbarkeit, Oberflächenqualität und Fertigungseffizienz", "Die Umsetzung war nicht Bestandteil des Auftrags; spätere operative Ergebnisse wurden nicht überprüft"],
+    },
   },
   {
     slug: "driessen",
