@@ -374,5 +374,52 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       ]
     }
   },
-  { slug: "renault-nissan", name: "Renault Nissan", logo: "/logos/renault-nissan.png" },
+  {
+    slug: "renault-nissan",
+    name: "Renault Nissan",
+    logo: "/logos/renault-nissan.png",
+    sector: {
+      en: "Automotive manufacturing — chassis assembly line engineering",
+      fr: "Industrie automobile – conception de ligne d’assemblage de trains roulants",
+      de: "Automobilfertigung – Engineering einer Fahrwerksmontagelinie",
+    },
+    summary: {
+      en: "Engineering development of a chassis and axle assembly line for Renault’s affordable vehicle programme in India (2007–2008), drawing on the manufacturing experience of an existing Romanian plant.",
+      fr: "Conception industrielle d’une ligne d’assemblage de trains roulants pour le programme de véhicules abordables Renault en Inde (2007–2008), en s’appuyant sur l’expérience de production d’un site existant en Roumanie.",
+      de: "Industrielle Entwicklung einer Fahrwerks- und Achsmontagelinie für das preisgünstige Fahrzeugprogramm von Renault in Indien (2007–2008), aufbauend auf der Fertigungserfahrung eines bestehenden Werks in Rumänien.",
+    },
+    challenge: {
+      en: "The challenge was to translate the know-how of an established automotive assembly operation into a new production line adapted to the Indian site. The line had to meet the cost objectives of an affordable vehicle programme while supporting consistent assembly quality, operator safety, efficient material flow and the required production rate.",
+      fr: "L’enjeu consistait à transposer le savoir-faire d’une production automobile existante vers une nouvelle ligne adaptée au site indien. La ligne devait répondre aux objectifs de coûts du programme de véhicules abordables tout en assurant une qualité d’assemblage constante, la sécurité des opérateurs, la fluidité des approvisionnements et la cadence de production requise.",
+      de: "Die Herausforderung bestand darin, das Know-how einer bestehenden Automobilmontage auf eine neue, an den indischen Standort angepasste Fertigungslinie zu übertragen. Die Linie musste die Kostenziele des preisgünstigen Fahrzeugprogramms erfüllen und zugleich eine konstante Montagequalität, Bedienersicherheit, effiziente Materialflüsse und die erforderliche Produktionsrate unterstützen.",
+    },
+    approach: {
+      en: "Developed the assembly process and equipment requirements using the Romanian production line as a reference. The engineering scope covered line layout, factory material flows, point-of-use component supply, operator pick-and-place zones, equipment technical specifications and mistake-proofing (poka-yoke). Quality, safety and production rate requirements were embedded in the specifications. Cost studies and requests for quotation (RFQs) were prepared for the production equipment to support supplier consultation and purchasing decisions.",
+      fr: "Développement du processus d’assemblage et du cahier des charges des équipements à partir de la ligne roumaine de référence. Le périmètre d’ingénierie couvrait l’implantation de la ligne, les flux de matières dans l’usine, l’approvisionnement des composants au poste de travail, les zones de prise et de dépose des opérateurs, les spécifications techniques des équipements et les dispositifs anti-erreur (poka-yoke). Les exigences de qualité, de sécurité et de cadence étaient intégrées aux spécifications. Des études de coûts et des demandes de devis (RFQ) ont été préparées pour les équipements de production afin d’appuyer la consultation des fournisseurs et les décisions d’achat.",
+      de: "Entwicklung des Montageprozesses und der Anlagenanforderungen anhand der rumänischen Referenzlinie. Der Engineering-Umfang umfasste das Linienlayout, Materialflüsse im Werk, die Bereitstellung von Komponenten am Arbeitsplatz, Greif- und Ablagebereiche für die Bediener, technische Anlagenspezifikationen und Fehlervermeidung (Poka-Yoke). Anforderungen an Qualität, Sicherheit und Produktionsrate wurden in die Spezifikationen integriert. Kostenstudien und Angebotsanfragen (RFQs) für die Fertigungsanlagen wurden zur Unterstützung der Lieferantenauswahl und Beschaffungsentscheidungen erstellt.",
+    },
+    results: {
+      en: [
+        "Assembly line concept adapted from Romanian production experience to the Indian manufacturing site",
+        "Production equipment specifications incorporating quality, safety and cycle-time requirements",
+        "Defined material flows and operator handling zones to support efficient line-side supply",
+        "Poka-yoke solutions incorporated into the equipment requirements to prevent assembly errors",
+        "Equipment cost studies and RFQ packages prepared for supplier consultation",
+      ],
+      fr: [
+        "Conception de ligne d’assemblage adaptée au site indien à partir de l’expérience de production roumaine",
+        "Cahiers des charges des équipements intégrant les exigences de qualité, de sécurité et de temps de cycle",
+        "Définition des flux de matières et des zones de manipulation des opérateurs pour faciliter l’approvisionnement de la ligne",
+        "Intégration de dispositifs poka-yoke dans les exigences équipements afin de prévenir les erreurs d’assemblage",
+        "Réalisation des études de coûts et préparation des dossiers de consultation fournisseurs pour les équipements",
+      ],
+      de: [
+        "Montagelinienkonzept auf Basis der rumänischen Fertigungserfahrung an den indischen Standort angepasst",
+        "Anlagenspezifikationen unter Berücksichtigung von Qualitäts-, Sicherheits- und Taktzeitanforderungen",
+        "Definition der Materialflüsse und Bediener-Handhabungsbereiche zur effizienten Bereitstellung an der Linie",
+        "Integration von Poka-Yoke-Lösungen in die Anlagenanforderungen zur Vermeidung von Montagefehlern",
+        "Kostenstudien und Angebotsanfragen für die Lieferantenkonsultation vorbereitet",
+      ],
+    },
+  },
 ];
