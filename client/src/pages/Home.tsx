@@ -21,7 +21,7 @@ export const Home = () => {
   return (
     <>
       <section className="bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800 text-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 lg:grid-cols-[1.15fr_0.85fr] lg:py-24">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 lg:max-w-[1440px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-10 lg:py-24 xl:grid-cols-[0.82fr_1.18fr]">
           <div>
             {user && <p className="mb-4 inline-block rounded-full bg-white/10 px-4 py-1 text-sm text-blue-100">{t.nav.welcomeBack} {user.name}</p>}
             <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">{copy.heroTitle}</h1>
