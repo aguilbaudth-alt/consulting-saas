@@ -54,25 +54,30 @@ export const AuditGuide = () => {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-blue-950 via-blue-900 to-emerald-800 text-white">
-        <div className="mx-auto max-w-4xl px-6 py-20 text-center">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-emerald-300">
+      <section className="bg-gradient-to-br from-blue-950 to-blue-800 text-white">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-14 text-center lg:grid-cols-[1fr_250px] lg:gap-16 lg:py-16 lg:text-left">
+          <div>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-blue-200">
             {t.auditGuide.eyebrow}
           </p>
           <h1 className="text-3xl font-bold leading-tight sm:text-5xl">{t.auditGuide.title}</h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-blue-100">{t.auditGuide.subtitle}</p>
+          <p className="mt-6 max-w-2xl text-lg text-blue-100">{t.auditGuide.subtitle}</p>
 
-          <div className="mx-auto mt-8 max-w-2xl rounded-xl border border-white/15 bg-white/10 px-6 py-4 text-sm font-medium text-blue-100">
+          <div className="mt-8 max-w-2xl rounded-xl border border-white/15 bg-white/10 px-6 py-4 text-sm font-medium text-blue-100">
             {copy.proof[0]} · {copy.proof[2]}
           </div>
 
           <div className="mt-10">
             <a
               href="#get-guide"
-              className="inline-block rounded-md bg-emerald-500 px-8 py-3 text-base font-semibold text-white shadow-lg shadow-emerald-900/30 transition hover:bg-emerald-400"
+              className="inline-block rounded-md bg-blue-600 px-8 py-3 text-base font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500"
             >
               {t.auditGuide.getGuideCta}
             </a>
+          </div>
+          </div>
+          <div className="mx-auto w-full max-w-[215px] lg:max-w-[250px]">
+            <img src={`/guides/cover-${language}.png`} alt={t.auditGuide.title} width={600} height={849} className="h-auto w-full rounded-lg border border-white/20 shadow-2xl" />
           </div>
         </div>
       </section>
@@ -177,7 +182,7 @@ export const AuditGuide = () => {
           <p className="mt-3 text-blue-100">{t.auditGuide.ctaBody}</p>
           <Link
             to={`/${language}/contact`}
-            className="mt-8 inline-block rounded-md bg-emerald-500 px-8 py-3 font-semibold text-white shadow-lg shadow-emerald-900/30 transition hover:bg-emerald-400"
+            className="mt-8 inline-block rounded-md bg-blue-600 px-8 py-3 font-semibold text-white shadow-lg shadow-blue-950/30 transition hover:bg-blue-500"
           >
             {copy.discuss}
           </Link>
