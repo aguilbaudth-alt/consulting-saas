@@ -7,7 +7,7 @@ interface Service {
 }
 
 interface MarketingCopy {
-  nav: { services: string; projects: string; about: string; contact: string; menu: string };
+  nav: { services: string; projects: string; resources: string; about: string; contact: string; menu: string };
   heroTitle: string;
   heroSubtitle: string;
   heroBody: string;
@@ -47,7 +47,7 @@ interface MarketingCopy {
 
 export const marketing: Record<Language, MarketingCopy> = {
   en: {
-    nav: { services: "Services", projects: "Projects", about: "About", contact: "Contact", menu: "Toggle menu" },
+    nav: { services: "Services", projects: "Projects", resources: "Resources", about: "About", contact: "Contact", menu: "Toggle menu" },
     heroTitle: "Your on-the-ground industrial partner in Asia",
     heroSubtitle: "Independent engineering, manufacturing and supplier quality support for international companies sourcing and producing in Asia.",
     heroBody: "From supplier qualification to production recovery, LEANOVEX helps you solve operational challenges locally, without the need to build a permanent regional team.",
@@ -99,7 +99,7 @@ export const marketing: Record<Language, MarketingCopy> = {
     footer: "Independent industrial engineering, manufacturing and supplier quality support in Asia",
   },
   fr: {
-    nav: { services: "Services", projects: "Projets", about: "À propos", contact: "Contact", menu: "Ouvrir le menu" },
+    nav: { services: "Services", projects: "Projets", resources: "Ressources", about: "À propos", contact: "Contact", menu: "Ouvrir le menu" },
     heroTitle: "Votre partenaire industriel de terrain en Asie",
     heroSubtitle: "Accompagnement indépendant en ingénierie, production et qualité fournisseurs pour les entreprises internationales qui s’approvisionnent et fabriquent en Asie.",
     heroBody: "De la qualification des fournisseurs au redressement de la production, LEANOVEX vous aide à résoudre vos défis opérationnels localement, sans devoir constituer une équipe régionale permanente.",
@@ -151,7 +151,7 @@ export const marketing: Record<Language, MarketingCopy> = {
     footer: "Accompagnement indépendant en ingénierie, production et qualité fournisseurs en Asie",
   },
   de: {
-    nav: { services: "Leistungen", projects: "Projekte", about: "Über mich", contact: "Kontakt", menu: "Menü öffnen" },
+    nav: { services: "Leistungen", projects: "Projekte", resources: "Ressourcen", about: "Über mich", contact: "Kontakt", menu: "Menü öffnen" },
     heroTitle: "Ihr Industriepartner vor Ort in Asien",
     heroSubtitle: "Unabhängige Unterstützung in Engineering, Fertigung und Lieferantenqualität für internationale Unternehmen, die in Asien einkaufen und produzieren.",
     heroBody: "Von der Lieferantenqualifizierung bis zur Produktionsstabilisierung hilft Ihnen LEANOVEX, operative Herausforderungen vor Ort zu lösen, ohne ein dauerhaftes regionales Team aufbauen zu müssen.",

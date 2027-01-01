@@ -13,6 +13,7 @@ export const MarketingLayout = () => {
   const routes = [
     { to: `/${language}#services`, label: copy.nav.services },
     { to: `/${language}#portfolio`, label: copy.nav.projects },
+    { to: `/${language}/resources`, label: copy.nav.resources },
     { to: `/${language}/about`, label: copy.nav.about },
     { to: `/${language}/contact`, label: copy.nav.contact },
   ];
@@ -31,22 +32,22 @@ export const MarketingLayout = () => {
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4">
           <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="text-base font-bold tracking-tight text-blue-950 sm:text-lg">LEANOVEX <span className="font-medium">Consulting</span></Link>
-          <nav className="hidden items-center gap-4 lg:flex">
+          <nav className="hidden items-center gap-4 xl:flex">
             {routes.map((route) => <Link key={route.to} to={route.to} className="text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
           </nav>
-          <div className="hidden items-center gap-4 lg:flex">
+          <div className="hidden items-center gap-4 xl:flex">
             <LanguageSwitcher />
             {signInArea}
             <Link to={contact} className="rounded-md bg-blue-800 px-4 py-2 text-center text-sm font-semibold text-white transition hover:bg-blue-700">{copy.discuss}</Link>
           </div>
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             <LanguageSwitcher />
             <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-label={copy.nav.menu} aria-expanded={menuOpen} className="flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 text-slate-600">{menuOpen ? "✕" : "☰"}</button>
           </div>
-          <Link to={contact} onClick={() => setMenuOpen(false)} className="w-full rounded-md bg-blue-800 px-3 py-2 text-center text-sm font-semibold text-white transition hover:bg-blue-700 lg:hidden">{copy.discuss}</Link>
+          <Link to={contact} onClick={() => setMenuOpen(false)} className="w-full rounded-md bg-blue-800 px-3 py-2 text-center text-sm font-semibold text-white transition hover:bg-blue-700 xl:hidden">{copy.discuss}</Link>
         </div>
         {menuOpen && (
-          <nav className="border-t border-slate-100 px-6 py-4 lg:hidden">
+          <nav className="border-t border-slate-100 px-6 py-4 xl:hidden">
             <div className="flex flex-col items-start gap-4">
               {routes.map((route) => <Link key={route.to} to={route.to} onClick={() => setMenuOpen(false)} className="text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
               {signInArea}
@@ -62,7 +63,7 @@ export const MarketingLayout = () => {
           <nav className="mt-5 flex flex-wrap justify-center gap-5">
             {routes.map((route) => <Link key={route.to} to={route.to} className="text-slate-200 hover:text-white">{route.label}</Link>)}
           </nav>
-          <p className="mt-4">&copy; {new Date().getFullYear()} LEANOVEX Consulting. {t.footer.rights}</p>
+          <p className="mt-4">&copy; 2014 LEANOVEX Consulting. {t.footer.rights}</p>
         </div>
       </footer>
     </div>

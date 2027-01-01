@@ -92,8 +92,9 @@ export const Home = () => {
         <h2 className="text-3xl font-bold text-blue-950">{details.resourcesTitle}</h2>
         <p className="mt-3 text-slate-600">{details.resourcesSubtitle}</p>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
-          {details.resources.map((item, i) => <Link key={item.title} to={`/${language}/resources/${resourceSlugs[i]}`} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm hover:border-blue-300"><h3 className="text-lg font-bold text-blue-950">{item.title}</h3><p className="mt-3 text-slate-600">{item.summary}</p></Link>)}
+          {details.resources.slice(0, 4).map((item, i) => <Link key={item.title} to={`/${language}/resources/${resourceSlugs[i]}`} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm hover:border-blue-300"><h3 className="text-lg font-bold text-blue-950">{item.title}</h3><p className="mt-3 text-slate-600">{item.summary}</p></Link>)}
         </div>
+        <Link to={`/${language}/resources`} className="mt-6 inline-block rounded-md border border-blue-800 px-5 py-3 font-semibold text-blue-900 transition hover:bg-blue-50">{details.allResources} →</Link>
       </section>
       <section className="mx-auto max-w-6xl px-6 py-12 sm:py-16">
         <div className="flex flex-col items-start justify-between gap-5 rounded-2xl border border-slate-200 bg-slate-50 p-6 md:flex-row md:items-center md:p-9">

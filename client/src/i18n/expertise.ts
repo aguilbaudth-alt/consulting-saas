@@ -1,7 +1,8 @@
 import type { Language } from "./translations";
+import { additionalResources } from "./additionalResources";
 
 export const serviceSlugs = ["supplier-selection", "production-readiness", "supplier-performance", "crisis-recovery"] as const;
-export const resourceSlugs = ["supplier-qualification-checklist", "production-readiness-checklist"] as const;
+export const resourceSlugs = ["supplier-qualification-checklist", "production-readiness-checklist", "manufacturing-transfer-quality", "supplier-capacity-bottleneck", "recurring-supplier-defects", "remote-supplier-governance", "fai-ppap-production-approval", "measurement-system-reliability", "visual-management-kanban", "production-crisis-recovery"] as const;
 
 interface Detail {
   description: string;
@@ -18,6 +19,7 @@ interface ExpertiseCopy {
   when: string;
   approach: string;
   resourcesTitle: string;
+  allResources: string;
   resourcesSubtitle: string;
   back: string;
   author: string;
@@ -29,7 +31,7 @@ interface ExpertiseCopy {
 
 export const expertise: Record<Language, ExpertiseCopy> = {
   en: {
-    visit: "Explore service", when: "When this service helps", approach: "How we work", resourcesTitle: "Practical manufacturing resources", resourcesSubtitle: "Two checklists for decisions before supplier approval and production launch.", back: "Back to services", author: "By Antoine Guilbaud · Founder, LEANOVEX", otherServices: "Other services", moreResources: "Related resources",
+    visit: "Explore service", when: "When this service helps", approach: "How we work", resourcesTitle: "Practical manufacturing resources", allResources: "View all resources", resourcesSubtitle: "Ten practical guides for supplier qualification, industrialization, quality improvement and manufacturing performance.", back: "Back to services", author: "By Antoine Guilbaud · Founder, LEANOVEX", otherServices: "Other services", moreResources: "Related resources",
     services: [
       { description: "Independent supplier qualification and factory assessment in Asia, to help international companies make informed sourcing decisions.", situations: ["Evaluating a new manufacturing partner or comparing shortlisted suppliers.", "Validating actual process capability, capacity and quality systems before an order.", "Assessing supplier risk when information is incomplete or inconsistent."], approach: ["Review product requirements, critical characteristics and the proposed manufacturing process.", "Assess the factory on site and compare observed evidence with the supplier’s documentation: equipment, traceability, quality controls, capacity and relevant risks.", "Prioritize gaps, establish a qualification plan with owners and deadlines, and verify critical corrective actions before the next decision."] },
       { description: "Independent industrialization and NPI support in Asia, from process preparation to production validation and ramp-up.", situations: ["Transferring production or launching a new product with an Asian supplier.", "A pilot run is successful, but production at target rate is not yet demonstrated.", "The factory and the engineering team interpret requirements differently."], approach: ["Review drawings, process flow, tooling, inspection methods and critical quality characteristics with the teams.", "Check readiness using real production data, process trials, agreed acceptance criteria and run-at-rate evidence when appropriate.", "Identify open issues, define owners and dates, then follow up to verify the process is stable before scaling."] },
@@ -51,10 +53,11 @@ export const expertise: Record<Language, ExpertiseCopy> = {
         { title: "Validate rate and quality together", body: "Compare trial output with required demand, check bottlenecks and examine quality data for critical characteristics. Agree any remaining qualification steps." },
         { title: "Agree a release decision and follow-up", body: "List open issues with owners and deadlines. Document the conditions under which production may scale, and check the corrective actions after ramp-up." },
       ] },
+      ...additionalResources.en,
     ],
   },
   fr: {
-    visit: "Découvrir le service", when: "Quand ce service est utile", approach: "Comment nous travaillons", resourcesTitle: "Ressources industrielles pratiques", resourcesSubtitle: "Deux checklists pour décider avant l’homologation d’un fournisseur et le lancement d’une production.", back: "Retour aux services", author: "Par Antoine Guilbaud · Fondateur de LEANOVEX", otherServices: "Autres services", moreResources: "Ressources associées",
+    visit: "Découvrir le service", when: "Quand ce service est utile", approach: "Comment nous travaillons", resourcesTitle: "Ressources industrielles pratiques", allResources: "Voir toutes les ressources", resourcesSubtitle: "Dix guides pratiques pour qualifier les fournisseurs, préparer la production, améliorer la qualité et maîtriser les opérations industrielles.", back: "Retour aux services", author: "Par Antoine Guilbaud · Fondateur de LEANOVEX", otherServices: "Autres services", moreResources: "Ressources associées",
     services: [
       { description: "Qualification de fournisseurs et évaluation indépendante des usines en Asie pour éclairer les décisions de sourcing des entreprises internationales.", situations: ["Évaluer un nouveau partenaire industriel ou comparer des fournisseurs présélectionnés.", "Valider les capabilités réelles, la capacité et le système qualité avant de commander.", "Évaluer les risques lorsque les informations sont incomplètes ou incohérentes."], approach: ["Revoir les exigences produit, les caractéristiques critiques et les processus envisagés.", "Évaluer l’usine sur site puis recouper les observations avec les documents : équipements, traçabilité, contrôles qualité, capacité et risques.", "Prioriser les écarts, définir un plan de qualification avec responsables et échéances, puis vérifier les actions correctives critiques avant la décision suivante."] },
       { description: "Accompagnement indépendant de l’industrialisation et du NPI en Asie, de la préparation des processus à la validation et à la montée en cadence.", situations: ["Transférer une production ou lancer un nouveau produit chez un fournisseur asiatique.", "Un lot pilote est réussi, mais la production à la cadence cible n’est pas démontrée.", "L’usine et les équipes d’ingénierie interprètent les exigences différemment."], approach: ["Revoir les plans, le flux de production, les outillages, les méthodes de contrôle et les caractéristiques critiques.", "Vérifier l’état de préparation à l’aide de données réelles, d’essais de production, de critères d’acceptation et de preuves de cadence si nécessaire.", "Identifier les points ouverts, désigner responsables et échéances, puis vérifier la stabilité du processus avant d’augmenter les volumes."] },
@@ -76,10 +79,11 @@ export const expertise: Record<Language, ExpertiseCopy> = {
         { title: "Valider la cadence et la qualité ensemble", body: "Comparez la sortie de l’essai à la demande, vérifiez les goulots et les données qualité des caractéristiques critiques. Convenez des validations restantes." },
         { title: "Définir la décision de lancement et le suivi", body: "Listez les points ouverts, responsables et échéances. Documentez les conditions de montée en cadence et vérifiez les actions après le lancement." },
       ] },
+      ...additionalResources.fr,
     ],
   },
   de: {
-    visit: "Leistung entdecken", when: "Wann diese Leistung hilft", approach: "Unsere Vorgehensweise", resourcesTitle: "Praxisnahe Fertigungsressourcen", resourcesSubtitle: "Zwei Checklisten für Entscheidungen vor der Lieferantenfreigabe und dem Produktionsanlauf.", back: "Zurück zu den Leistungen", author: "Von Antoine Guilbaud · Gründer von LEANOVEX", otherServices: "Weitere Leistungen", moreResources: "Passende Ressourcen",
+    visit: "Leistung entdecken", when: "Wann diese Leistung hilft", approach: "Unsere Vorgehensweise", resourcesTitle: "Praxisnahe Fertigungsressourcen", allResources: "Alle Ressourcen ansehen", resourcesSubtitle: "Zehn praxisnahe Leitfäden zur Lieferantenqualifizierung, Produktionsvorbereitung, Qualität und operativen Leistung.", back: "Zurück zu den Leistungen", author: "Von Antoine Guilbaud · Gründer von LEANOVEX", otherServices: "Weitere Leistungen", moreResources: "Passende Ressourcen",
     services: [
       { description: "Unabhängige Lieferantenqualifizierung und Werksbewertung in Asien für fundierte Beschaffungsentscheidungen internationaler Unternehmen.", situations: ["Einen neuen Fertigungspartner bewerten oder ausgewählte Lieferanten vergleichen.", "Tatsächliche Prozessfähigkeit, Kapazität und Qualitätssysteme vor der Bestellung prüfen.", "Lieferantenrisiken bei unvollständigen oder widersprüchlichen Informationen bewerten."], approach: ["Produktanforderungen, kritische Merkmale und geplante Fertigungsprozesse prüfen.", "Das Werk vor Ort bewerten und Beobachtungen mit Unterlagen zu Ausrüstung, Rückverfolgbarkeit, Qualitätskontrollen, Kapazität und Risiken abgleichen.", "Abweichungen priorisieren, einen Qualifizierungsplan mit Verantwortlichen und Terminen festlegen und kritische Korrekturmaßnahmen vor der nächsten Entscheidung prüfen."] },
       { description: "Unabhängige Unterstützung bei Industrialisierung und NPI in Asien, von der Prozessvorbereitung bis zur Validierung und zum Produktionshochlauf.", situations: ["Eine Produktion verlagern oder ein neues Produkt bei einem asiatischen Lieferanten einführen.", "Eine Pilotserie ist erfolgreich, der Zieltakt jedoch nicht nachgewiesen.", "Das Werk und das Engineering-Team interpretieren Anforderungen unterschiedlich."], approach: ["Zeichnungen, Prozessabläufe, Werkzeuge, Prüfmethoden und kritische Qualitätsmerkmale prüfen.", "Die Produktionsreife anhand realer Daten, Versuche, Abnahmekriterien und gegebenenfalls Taktvalidierung prüfen.", "Offene Punkte, Verantwortliche und Termine festlegen und die Prozessstabilität vor der Skalierung nachverfolgen."] },
@@ -101,6 +105,7 @@ export const expertise: Record<Language, ExpertiseCopy> = {
         { title: "Takt und Qualität gemeinsam validieren", body: "Vergleichen Sie die Versuchsausbringung mit dem Bedarf, prüfen Sie Engpässe und Qualitätsdaten kritischer Merkmale. Vereinbaren Sie verbleibende Validierungen." },
         { title: "Freigabe und Nachverfolgung vereinbaren", body: "Listen Sie offene Punkte, Verantwortliche und Fristen auf. Dokumentieren Sie die Bedingungen für den Hochlauf und prüfen Sie die Korrekturmaßnahmen danach." },
       ] },
+      ...additionalResources.de,
     ],
   },
 };

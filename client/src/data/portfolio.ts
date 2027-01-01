@@ -201,6 +201,50 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
   { slug: "ista", name: "ISTA", logo: "/logos/ista.png" },
   { slug: "datamars", name: "DataMars", logo: "/logos/datamars.png" },
-  { slug: "b-braun", name: "B.Braun", logo: "/logos/b-braun.png" },
+  {
+    slug: "b-braun",
+    name: "B.Braun",
+    logo: "/logos/b-braun.png",
+    sector: {
+      en: "Medical devices — industrial transfer & quality management",
+      fr: "Dispositifs médicaux – transfert industriel et management de la qualité",
+      de: "Medizintechnik – Industrieverlagerung und Qualitätsmanagement"
+    },
+    summary: {
+      en: "Greenfield production start-up for Suturex & Renodex in Thailand (2008–2010), now part of the B. Braun Group. Industrial transfer of surgical needle manufacturing from France, with quality preservation as the central objective.",
+      fr: "Démarrage d'un site de production de Suturex & Renodex en Thaïlande (2008–2010), aujourd'hui intégré au groupe B. Braun. Transfert industriel de la fabrication d'aiguilles chirurgicales depuis la France, avec comme objectif central le maintien de la qualité.",
+      de: "Aufbau eines neuen Produktionsstandorts für Suturex & Renodex in Thailand (2008–2010), heute Teil der B. Braun-Gruppe. Verlagerung der Fertigung chirurgischer Nahtnadeln aus Frankreich mit dem zentralen Ziel, die Qualität zu erhalten."
+    },
+    challenge: {
+      en: "The Thai production site started with an empty factory and three technicians. As Quality & Technical Manager, the primary responsibility was to ensure that the transfer of manufacturing know-how and the subsequent production ramp-up did not compromise the quality achieved at the French plant in Sarlat. Needle tip sharpening and cleaning were the most demanding quality challenges.",
+      fr: "Le site thaïlandais partait d'une usine vide et d'une équipe de trois techniciens. En tant que Quality & Technical Manager, la mission principale était de garantir que le transfert du savoir-faire industriel et la montée en cadence ne dégradent pas la qualité obtenue dans l'usine française de Sarlat. L'affûtage des pointes d'aiguilles et leur lavage constituaient les principaux défis qualité.",
+      de: "Der thailändische Standort begann mit einer leeren Fabrik und drei Technikern. Als Quality & Technical Manager bestand die Hauptaufgabe darin, beim Transfer des Fertigungs-Know-hows und beim anschließenden Produktionshochlauf das Qualitätsniveau des französischen Werks in Sarlat zu sichern. Das Schleifen der Nadelspitzen und die Reinigung stellten die größten Qualitätsherausforderungen dar."
+    },
+    approach: {
+      en: "Supported equipment procurement, the transfer and installation of machinery from France, recruitment of the first production operators, and hands-on training of local teams. Particular attention was paid to quality-critical processes. A new 13-stage cleaning system was developed with a Chinese equipment supplier, integrating water purification, deionized water, sensors and regular process measurements.",
+      fr: "Accompagnement de l'achat des équipements, du transfert et de l'installation de machines depuis la France, du recrutement des premiers opérateurs de production et de la formation pratique des équipes locales. Une attention particulière a été portée aux procédés critiques pour la qualité. Un nouveau système de lavage en 13 étapes a été développé avec un fournisseur d'équipements chinois, intégrant purification de l'eau, eau déionisée, capteurs et mesures régulières du procédé.",
+      de: "Unterstützung bei der Beschaffung der Ausrüstung, Verlagerung und Installation von Maschinen aus Frankreich, Einstellung der ersten Produktionsmitarbeiter und praxisnahen Schulung der lokalen Teams. Besonderes Augenmerk lag auf qualitätskritischen Prozessen. Gemeinsam mit einem chinesischen Anlagenlieferanten wurde ein neues 13-stufiges Reinigungssystem mit Wasseraufbereitung, deionisiertem Wasser, Sensoren und regelmäßigen Prozessmessungen entwickelt."
+    },
+    results: {
+      en: [
+        "Manufacturing equipment and process know-how transferred from France to Thailand",
+        "Local production team established and trained to support the ramp-up",
+        "Quality-critical needle sharpening and cleaning addressed during the industrial transfer",
+        "New cleaning system achieved better cleaning quality than the Swiss equipment used at the French plant"
+      ],
+      fr: [
+        "Transfert d'équipements de fabrication et de savoir-faire industriel de la France vers la Thaïlande",
+        "Constitution et formation de l'équipe locale de production pour accompagner la montée en cadence",
+        "Prise en compte des procédés critiques d'affûtage et de lavage dès le transfert industriel",
+        "Nouveau système de lavage offrant une qualité de nettoyage supérieure à celle des équipements suisses utilisés dans l'usine française"
+      ],
+      de: [
+        "Transfer von Fertigungsanlagen und Prozess-Know-how von Frankreich nach Thailand",
+        "Aufbau und Schulung des lokalen Produktionsteams für den Produktionshochlauf",
+        "Berücksichtigung der qualitätskritischen Schleif- und Reinigungsprozesse während des Transfers",
+        "Neues Reinigungssystem mit höherer Reinigungsqualität als die im französischen Werk eingesetzten Schweizer Anlagen"
+      ]
+    }
+  },
   { slug: "renault-nissan", name: "Renault Nissan", logo: "/logos/renault-nissan.png" },
 ];

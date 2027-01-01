@@ -19,7 +19,7 @@ export const ExpertisePage = ({ resource = false }: { resource?: boolean }) => {
   if (!title) return <Navigate to={`/${language}#services`} replace />;
   return (
     <article className="mx-auto max-w-4xl px-6 py-14 sm:py-20">
-      <Link to={`/${language}#services`} className="text-sm font-semibold text-blue-700 hover:underline">← {detail.back}</Link>
+      <Link to={resource ? `/${language}/resources` : `/${language}#services`} className="text-sm font-semibold text-blue-700 hover:underline">← {resource ? detail.resourcesTitle : detail.back}</Link>
       <h1 className="mt-6 text-3xl font-bold tracking-tight text-blue-950 sm:text-5xl">{title}</h1>
       <p className="mt-5 text-xl leading-relaxed text-slate-700">{description}</p>
       {resource ? <>

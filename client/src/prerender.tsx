@@ -46,6 +46,7 @@ export function pages() {
         url: `${site}${base}/services/${slug}`, provider: { "@id": org["@id"] }, areaServed: "Asia",
       }]);
     }
+    add("/resources", e.resourcesTitle, e.resourcesSubtitle);
     for (const [i, slug] of resourceSlugs.entries()) {
       const article = e.resources[i];
       add(`/resources/${slug}`, article.title, article.summary, true, [{
