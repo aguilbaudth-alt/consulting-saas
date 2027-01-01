@@ -40,25 +40,27 @@ export const PortfolioProject = () => {
 
         {summary && <p className="mt-6 text-lg text-slate-700">{summary}</p>}
 
+        {supplierCategories && supplierCategories.length > 0 && (
+          <div className="mt-6 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 sm:px-5">
+            <h2 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">
+              {language === "fr" ? "Périmètre industriel" : language === "de" ? "Industrieller Umfang" : "Industrial scope"}
+            </h2>
+            <ul className="flex flex-wrap gap-2">
+              {supplierCategories.map((category) => (
+                <li key={category} className="rounded-full border border-blue-100 bg-white px-3 py-1 text-sm font-medium text-blue-950">
+                  {category}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {project.photo && (
           <img
             src={project.photo}
             alt={project.name}
             className="mt-8 w-full rounded-2xl border border-slate-200 object-cover"
           />
-        )}
-
-        {supplierCategories && supplierCategories.length > 0 && (
-          <div className="mt-6 flex flex-wrap gap-2">
-            {supplierCategories.map((category) => (
-              <span
-                key={category}
-                className="rounded-full bg-blue-50 px-3 py-1 text-sm font-medium text-blue-900"
-              >
-                {category}
-              </span>
-            ))}
-          </div>
         )}
 
         {!challenge && !approach && !results && (

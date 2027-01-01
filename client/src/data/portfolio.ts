@@ -110,9 +110,9 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       de: "Unabhängige Sustainable Supply Chain Audits (SSCA) für ba&sh mit Schwerpunkt auf ethischen, sozialen und ökologischen Praktiken von Schmuck- und Metallaccessoire-Herstellern in Asien.",
     },
     supplierCategories: {
-      en: ["Jewelry & metal accessories manufacturing"],
-      fr: ["Fabrication de bijoux et accessoires métalliques"],
-      de: ["Herstellung von Schmuck und Metallaccessoires"],
+      en: ["Jewellery", "Metal accessories"],
+      fr: ["Bijoux", "Accessoires métalliques"],
+      de: ["Schmuck", "Metallaccessoires"],
     },
     challenge: {
       en: "For a fashion brand sourcing jewellery and metal accessories in Asia, responsible sourcing requires more than a declaration of compliance. ba&sh needed independent, comparable assessments of suppliers’ real working practices, governance and environmental management, with a clear understanding of where improvements were needed.",
@@ -156,6 +156,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       fr: "Étude d’amélioration du processus de peinture de pièces composites haut de gamme pour les secteurs automobile et moto, réalisée pour Cobra Advanced Composites en Thaïlande.",
       de: "Studie zur Verbesserung des Lackierprozesses hochwertiger Verbundbauteile für die Automobil- und Motorradindustrie bei Cobra Advanced Composites in Thailand.",
     },
+    supplierCategories: {
+      en: ["Carbon-fibre components", "Premium automotive and motorcycle parts", "Painting and surface finishing"],
+      fr: ["Composants en fibre de carbone", "Pièces automobiles et motos haut de gamme", "Peinture et finition de surface"],
+      de: ["Carbonfaserbauteile", "Premium-Automobil- und Motorradteile", "Lackierung und Oberflächenfinish"],
+    },
     challenge: {
       en: "Cobra Advanced Composites manufactures lightweight carbon-fibre components for premium cars and motorcycles, including exterior and interior parts with demanding surface-finish requirements. The challenge was to assess opportunities to improve the painting process while preserving the visual quality and repeatability expected in this market.",
       fr: "Cobra Advanced Composites fabrique des composants légers en fibre de carbone pour les voitures et motos haut de gamme, notamment des pièces intérieures et extérieures soumises à des exigences élevées de finition. L’enjeu était d’étudier les possibilités d’amélioration du processus de peinture tout en préservant la qualité visuelle et la répétabilité attendues sur ce marché.",
@@ -186,6 +191,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       en: "Lean transformation of Driessen’s Front End Engineering (FEE) department, which managed more than 200 concurrent projects. The engagement combined a Value Stream Mapping audit, redesigned engineering processes and visual management of project flow through a physical Kanban board.",
       fr: "Transformation Lean du département Front End Engineering (FEE) de Driessen, qui gérait plus de 200 projets en parallèle. La mission associait un audit par Value Stream Mapping, la refonte des processus d’ingénierie et le pilotage visuel des flux de projets au moyen d’un tableau Kanban physique.",
       de: "Lean-Transformation des Front-End-Engineering-Bereichs (FEE) von Driessen, der mehr als 200 parallele Projekte betreute. Das Projekt verband ein Value-Stream-Mapping-Audit, neu gestaltete Engineering-Prozesse und die visuelle Steuerung des Projektflusses mit einem physischen Kanban-Board.",
+    },
+    supplierCategories: {
+      en: ["Aerospace components", "New product industrialization", "FAI and PPAP"],
+      fr: ["Composants aéronautiques", "Industrialisation de nouvelles pièces", "FAI et PPAP"],
+      de: ["Luftfahrtkomponenten", "Industrialisierung neuer Bauteile", "FAI und PPAP"],
     },
     challenge: {
       en: "An FEE department of approximately 80 engineers, technicians and project leaders handled everything from quotation and prototyping to validation and transfer to serial production. With more than 200 projects in progress, the challenge was to make priorities, ownership, workload and bottlenecks visible across functions, reduce delays at handovers and establish a repeatable process that teams could sustain independently.",
@@ -234,6 +244,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "en": "Eight years leading ista’s Engineering & Quality organisation in Asia (2018–2026), based in Bangkok. Regional technical and quality support for smart metering, smart-home and IoT products within a group serving over 13 million homes worldwide during this period.",
       "fr": "Huit années à la direction de l’ingénierie et de la qualité d’ista en Asie (2018–2026), depuis Bangkok. Accompagnement technique et qualité régional pour les produits de comptage intelligent, de smart home et d’IoT, au sein d’un groupe desservant plus de 13 millions de logements dans le monde pendant cette période.",
       "de": "Acht Jahre Leitung der Engineering- und Qualitätsorganisation von ista in Asien (2018–2026), mit Sitz in Bangkok. Regionale technische und qualitätsbezogene Unterstützung für intelligente Messtechnik, Smart-Home- und IoT-Produkte innerhalb einer Unternehmensgruppe, die in diesem Zeitraum weltweit mehr als 13 Millionen Wohnungen versorgte."
+    },
+    supplierCategories: {
+      en: ["Smart metering and IoT devices", "Printed circuits and PCBA", "Injection-moulded plastics", "Electrical wiring harnesses"],
+      fr: ["Comptage intelligent et objets connectés", "Circuits imprimés et PCBA", "Pièces plastiques injectées", "Faisceaux électriques"],
+      de: ["Intelligente Messtechnik und IoT-Geräte", "Leiterplatten und PCBA", "Kunststoffspritzgussteile", "Kabelbäume"],
     },
     "challenge": {
       "en": "As a European metering business working with manufacturing partners in Asia, ista needed close coordination between European engineering stakeholders and local suppliers. The challenge was to support new products and manufacturing processes while maintaining quality and delivery performance across multiple suppliers, technologies and cultures.",
@@ -292,6 +307,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       fr: "Transformation industrielle de l’activité de fabrication RFID de Datamars en Thaïlande entre 2010 et 2014, avec le pilotage de l’ingénierie d’un site en croissance d’environ 600 personnes. Le programme associait automatisation de précision, suivi numérique des procédés, systèmes qualité et développement des compétences techniques et de production.",
       de: "Industrielle Transformation der RFID-Fertigung von Datamars in Thailand zwischen 2010 und 2014, mit Verantwortung für das Engineering eines wachsenden Standorts mit rund 600 Beschäftigten. Das Programm verband Präzisionsautomatisierung, digitale Prozessüberwachung, Qualitätssysteme und die Weiterentwicklung technischer und produktionsbezogener Kompetenzen.",
     },
+    supplierCategories: {
+      en: ["RFID transponders", "Glass microcapsules", "Precision automation"],
+      fr: ["Transpondeurs RFID", "Microcapsules de verre", "Automatisation de précision"],
+      de: ["RFID-Transponder", "Glas-Mikrokapseln", "Präzisionsautomatisierung"],
+    },
     challenge: {
       en: "The factory was expanding rapidly from a relatively small operation with limited automation and process monitoring. Scaling production while maintaining and improving quality required more repeatable processes, stronger control of manufacturing parameters and greater technical capability. A particularly demanding product was a rice-grain-sized RFID transponder, with miniature electronics sealed inside a glass capsule. Operations such as dispensing minute quantities of silicone into glass microtubes required a level of precision and consistency that manual work could not reliably achieve.",
       fr: "L’usine se développait rapidement à partir d’une structure encore relativement petite, peu automatisée et disposant d’un suivi limité des procédés. La montée en capacité, tout en améliorant la qualité, nécessitait des procédés plus répétables, une maîtrise renforcée des paramètres de fabrication et une montée en compétences. Un produit particulièrement exigeant était le transpondeur RFID de la taille d’un grain de riz, dont l’électronique miniature était encapsulée dans une capsule de verre. Des opérations comme le microdosage de silicone dans les microtubes en verre nécessitaient une précision et une régularité difficiles à atteindre manuellement.",
@@ -340,6 +360,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       fr: "Démarrage d'un site de production de Suturex & Renodex en Thaïlande (2008–2010), aujourd'hui intégré au groupe B. Braun. Transfert industriel de la fabrication d'aiguilles chirurgicales depuis la France, avec comme objectif central le maintien de la qualité.",
       de: "Aufbau eines neuen Produktionsstandorts für Suturex & Renodex in Thailand (2008–2010), heute Teil der B. Braun-Gruppe. Verlagerung der Fertigung chirurgischer Nahtnadeln aus Frankreich mit dem zentralen Ziel, die Qualität zu erhalten."
     },
+    supplierCategories: {
+      en: ["Surgical suture needles", "Needle-tip sharpening", "Cleaning and surface cleanliness"],
+      fr: ["Aiguilles de suture chirurgicales", "Affûtage des pointes", "Lavage et propreté de surface"],
+      de: ["Chirurgische Nahtnadeln", "Schleifen der Nadelspitzen", "Reinigung und Oberflächensauberkeit"],
+    },
     challenge: {
       en: "The Thai production site started with an empty factory and three technicians. As Quality & Technical Manager, the primary responsibility was to ensure that the transfer of manufacturing know-how and the subsequent production ramp-up did not compromise the quality achieved at the French plant in Sarlat. Needle tip sharpening and cleaning were the most demanding quality challenges.",
       fr: "Le site thaïlandais partait d'une usine vide et d'une équipe de trois techniciens. En tant que Quality & Technical Manager, la mission principale était de garantir que le transfert du savoir-faire industriel et la montée en cadence ne dégradent pas la qualité obtenue dans l'usine française de Sarlat. L'affûtage des pointes d'aiguilles et leur lavage constituaient les principaux défis qualité.",
@@ -384,6 +409,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       en: "Engineering development of a chassis and axle assembly line for Renault’s affordable vehicle programme in India (2007–2008), drawing on the manufacturing experience of an existing Romanian plant.",
       fr: "Conception industrielle d’une ligne d’assemblage de trains roulants pour le programme de véhicules abordables Renault en Inde (2007–2008), en s’appuyant sur l’expérience de production d’un site existant en Roumanie.",
       de: "Industrielle Entwicklung einer Fahrwerks- und Achsmontagelinie für das preisgünstige Fahrzeugprogramm von Renault in Indien (2007–2008), aufbauend auf der Fertigungserfahrung eines bestehenden Werks in Rumänien.",
+    },
+    supplierCategories: {
+      en: ["Chassis and axle assemblies", "Assembly equipment", "Line-side component supply"],
+      fr: ["Trains roulants automobiles", "Équipements d’assemblage", "Approvisionnement des postes"],
+      de: ["Fahrwerks- und Achsbaugruppen", "Montageanlagen", "Materialbereitstellung an der Linie"],
     },
     challenge: {
       en: "The challenge was to translate the know-how of an established automotive assembly operation into a new production line adapted to the Indian site. The line had to meet the cost objectives of an affordable vehicle programme while supporting consistent assembly quality, operator safety, efficient material flow and the required production rate.",
