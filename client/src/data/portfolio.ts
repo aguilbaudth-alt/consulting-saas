@@ -27,7 +27,7 @@ export interface PortfolioProject {
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
     slug: "pur",
-    name: "PUR",
+    name: "PUR / CHANEL",
     logo: "/logos/pur.svg",
     sector: {
       en: "Environmental & social impact consulting",
@@ -35,9 +35,9 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       de: "Beratung zu Umwelt- und Sozialauswirkungen",
     },
     summary: {
-      en: "Independent on-site HSSE audits of Asian suppliers for a French luxury goods brand, conducted through PUR’s sustainability audit programme. The assignment provided a consistent view of supplier risks and practical corrective actions across a diverse manufacturing network. The client’s identity remains confidential under NDA.",
-      fr: "Audits HSSE indépendants sur site auprès de fournisseurs asiatiques d’une marque française de luxe, dans le cadre du programme d’audit de durabilité de PUR. La mission visait à établir une vision homogène des risques et des actions correctives dans un réseau de fabrication diversifié. L’identité du client demeure confidentielle conformément à l’accord de confidentialité.",
-      de: "Unabhängige HSSE-Vor-Ort-Audits bei asiatischen Lieferanten einer französischen Luxusmarke im Rahmen des Nachhaltigkeitsauditprogramms von PUR. Ziel war eine einheitliche Bewertung der Lieferantenrisiken und praktikable Korrekturmaßnahmen in einem vielfältigen Fertigungsnetzwerk. Die Identität des Kunden bleibt aufgrund der Vertraulichkeitsvereinbarung geschützt.",
+      en: "Independent on-site HSSE audits of CHANEL’s Asian suppliers, conducted through PUR’s sustainability audit programme. The assignment provided a consistent view of supplier risks and practical corrective actions across the luxury brand’s diverse manufacturing network.",
+      fr: "Audits HSSE indépendants sur site auprès des fournisseurs asiatiques de CHANEL, réalisés dans le cadre du programme d’audit de durabilité de PUR. La mission visait à établir une vision homogène des risques et des actions correctives dans le réseau de fabrication diversifié de la marque de luxe.",
+      de: "Unabhängige HSSE-Vor-Ort-Audits bei asiatischen Lieferanten von CHANEL im Rahmen des Nachhaltigkeitsauditprogramms von PUR. Ziel war eine einheitliche Bewertung der Lieferantenrisiken und praktikable Korrekturmaßnahmen im vielfältigen Fertigungsnetzwerk der Luxusmarke.",
     },
     supplierCategories: {
       en: [
@@ -72,9 +72,9 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       ],
     },
     challenge: {
-      en: "The client needed comparable, evidence-based assessments of suppliers with very different technologies and working environments. The challenge was to identify health and safety, social, environmental and governance risks that might not be visible from headquarters, while applying a consistent methodology and working effectively with local management and employees.",
-      fr: "Le client avait besoin d’évaluations comparables et étayées de fournisseurs utilisant des procédés et évoluant dans des environnements de travail très différents. L’enjeu était d’identifier les risques de santé et sécurité, sociaux, environnementaux et de gouvernance parfois difficiles à apprécier à distance, tout en appliquant une méthodologie homogène et en travaillant efficacement avec les directions et les salariés locaux.",
-      de: "Der Kunde benötigte vergleichbare, evidenzbasierte Bewertungen von Lieferanten mit sehr unterschiedlichen Technologien und Arbeitsumgebungen. Die Herausforderung bestand darin, Gesundheits-, Sicherheits-, Sozial-, Umwelt- und Governance-Risiken zu erkennen, die aus der Ferne schwer einzuschätzen waren, dabei eine einheitliche Methodik anzuwenden und mit lokalen Führungskräften und Beschäftigten zusammenzuarbeiten.",
+      en: "CHANEL needed comparable, evidence-based assessments of suppliers with very different technologies and working environments. The challenge was to identify health and safety, social, environmental and governance risks that might not be visible from headquarters, while applying a consistent methodology and working effectively with local management and employees.",
+      fr: "CHANEL avait besoin d’évaluations comparables et étayées de fournisseurs utilisant des procédés et évoluant dans des environnements de travail très différents. L’enjeu était d’identifier les risques de santé et sécurité, sociaux, environnementaux et de gouvernance parfois difficiles à apprécier à distance, tout en appliquant une méthodologie homogène et en travaillant efficacement avec les directions et les salariés locaux.",
+      de: "CHANEL benötigte vergleichbare, evidenzbasierte Bewertungen von Lieferanten mit sehr unterschiedlichen Technologien und Arbeitsumgebungen. Die Herausforderung bestand darin, Gesundheits-, Sicherheits-, Sozial-, Umwelt- und Governance-Risiken zu erkennen, die aus der Ferne schwer einzuschätzen waren, dabei eine einheitliche Methodik anzuwenden und mit lokalen Führungskräften und Beschäftigten zusammenzuarbeiten.",
     },
     approach: {
       en: "Conducted full-day factory audits combining direct observation of production, safety measures, chemical handling and environmental practices with employee interviews and documentary checks (including employment contracts, payslips, licences and risk assessments). Observations were cross-checked against records and scored using PUR’s governance, health and safety, social and environmental criteria. Findings were translated into actionable corrective plans and reported to PUR for follow-up.",
