@@ -3,18 +3,19 @@ import { Link } from "react-router-dom";
 import { submitLead } from "../api/leads";
 import { useLanguage } from "../context/useLanguage";
 import { usePageMeta } from "../hooks/usePageMeta";
+import { marketing } from "../i18n/marketing";
 
 interface FormState {
   name: string;
   email: string;
   company: string;
-  phone: string;
 }
 
-const initialForm: FormState = { name: "", email: "", company: "", phone: "" };
+const initialForm: FormState = { name: "", email: "", company: "" };
 
 export const AuditGuide = () => {
   const { t, language } = useLanguage();
+  const copy = marketing[language];
   const [form, setForm] = useState<FormState>(initialForm);
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -39,7 +40,6 @@ export const AuditGuide = () => {
         name: form.name,
         email: form.email,
         company: form.company,
-        phone: form.phone || undefined,
         source: "audit-guide",
         lang: language,
       });
@@ -62,12 +62,8 @@ export const AuditGuide = () => {
           <h1 className="text-3xl font-bold leading-tight sm:text-5xl">{t.auditGuide.title}</h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-blue-100">{t.auditGuide.subtitle}</p>
 
-          <div className="mx-auto mt-10 inline-flex flex-col items-center gap-2 rounded-xl bg-white/10 px-6 py-4 backdrop-blur sm:flex-row sm:gap-6">
-            <span className="text-2xl font-bold text-emerald-300">{t.auditGuide.years}</span>
-            <span className="hidden text-blue-200 sm:inline">{t.auditGuide.yearsSub}</span>
-            <span className="hidden h-6 w-px bg-blue-300/40 sm:inline-block" />
-            <span className="text-2xl font-bold text-emerald-300">{t.auditGuide.factories}</span>
-            <span className="hidden text-blue-200 sm:inline">{t.auditGuide.factoriesSub}</span>
+          <div className="mx-auto mt-8 max-w-2xl rounded-xl border border-white/15 bg-white/10 px-6 py-4 text-sm font-medium text-blue-100">
+            {copy.proof[0]} · {copy.proof[2]}
           </div>
 
           <div className="mt-10">
@@ -160,18 +156,6 @@ export const AuditGuide = () => {
                       className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:border-blue-600 focus:outline-none focus:ring-1 focus:ring-blue-600"
                     />
                   </div>
-                  <div>
-                    <label className="block text-sm font-medium text-slate-700">
-                      {t.auditGuide.fieldPhone}{" "}
-                      <span className="font-normal text-slate-400">{t.auditGuide.optional}</span>
-                    </label>
-                    <input
-                      type="tel"
-                      value={form.phone}
-                      onChange={handleChange("phone")}
-                      className="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:border-blue-600 focus:outline-none focus:ring-1 focus:ring-blue-600"
-                    />
-                  </div>
                   {error && <p className="text-sm text-red-600">{error}</p>}
                   <button
                     type="submit"
@@ -195,7 +179,7 @@ export const AuditGuide = () => {
             to={`/${language}/contact`}
             className="mt-8 inline-block rounded-md bg-emerald-500 px-8 py-3 font-semibold text-white shadow-lg shadow-emerald-900/30 transition hover:bg-emerald-400"
           >
-            {t.auditGuide.ctaButton}
+            {copy.discuss}
           </Link>
         </div>
       </section>

@@ -151,7 +151,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     slug: "driessen",
     name: "Driessen",
     logo: "/logos/driessen.png",
-    photo: "/portfolio/driessen-kanban.webp",
+    photo: "/images/kanban-fai-reconstruction.webp",
     sector: {
       en: "Aerospace manufacturing — Lean & continuous improvement",
       fr: "Industrie aéronautique — Lean et amélioration continue",

@@ -7,6 +7,7 @@ import { About } from "./pages/About";
 import { AuditGuide } from "./pages/AuditGuide";
 import { Contact } from "./pages/Contact";
 import { Home } from "./pages/Home";
+import { ExpertisePage } from "./pages/ExpertisePage";
 import { Login } from "./pages/Login";
 import { PortfolioProject } from "./pages/PortfolioProject";
 import { Register } from "./pages/Register";
@@ -41,6 +42,8 @@ const App = () => (
         <Route path="about" element={<About />} />
         <Route path="audit-guide" element={<AuditGuide />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="services/:slug" element={<ExpertisePage />} />
+        <Route path="resources/:slug" element={<ExpertisePage resource />} />
         <Route path="portfolio/:slug" element={<PortfolioProject />} />
         <Route path="*" element={<LangHomeRedirect />} />
       </Route>

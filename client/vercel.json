@@ -3,6 +3,21 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/:lang(en|fr|de)",
+      "destination": "/:lang/index.html"
+    },
+    {
+      "source": "/:lang(en|fr|de)/:page(about|contact|audit-guide)",
+      "destination": "/:lang/:page/index.html"
+    },
+    {
+      "source": "/:lang(en|fr|de)/:section(services|resources|portfolio)/:slug",
+      "destination": "/:lang/:section/:slug/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ]
 }

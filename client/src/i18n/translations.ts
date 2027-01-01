@@ -150,9 +150,9 @@ export const translations: Record<Language, Translations> = {
       registerButton: "Continue to sign up",
     },
     home: {
-      metaTitle: "Supplier Quality Audits & Sourcing Risk Consulting in Asia",
+      metaTitle: "Independent Industrial Engineering & Supplier Quality Support in Asia",
       metaDescription:
-        "Independent supplier audits, factory inspections, and sourcing risk management across Asia. 20+ years of field experience, 500+ factories audited. Schedule a consultation.",
+        "Independent industrial engineering, manufacturing and supplier quality support for international companies producing and sourcing in Asia.",
       heroTitle: "Supplier Risk Control in Asia",
       heroSubtitle: "Local and independent partner in Asia to reduce your manufacturing risks",
       scheduleConsultation: "Schedule a Consultation",
@@ -160,10 +160,10 @@ export const translations: Record<Language, Translations> = {
       pillarsTitle: "Four Pillars of Supplier Risk Control",
       pillarsSubtitle:
         "A structured approach covering the full supplier lifecycle, from selection to recovery.",
-      years: "20+ years",
-      yearsSub: "of field experience in Asia",
-      factories: "500+ factories",
-      factoriesSub: "audited across Asia",
+      years: "20 years",
+      yearsSub: "of industrial experience",
+      factories: "Regional expertise",
+      factoriesSub: "across Southeast Asia",
       trustedBy:
         "Trusted by corporate buyers, sourcing managers, e-commerce brands, importers & distributors",
       portfolioTitle: "Sample Projects Portfolio",
@@ -206,19 +206,19 @@ export const translations: Record<Language, Translations> = {
     auditGuide: {
       metaTitle: "Free Supplier Audit Guide: 10 Red Flags Sourcing in Thailand",
       metaDescription:
-        "Free supplier audit checklist: 10 red flags to spot before sourcing factories in Thailand, based on 500+ factory audits across Asia.",
+        "Free supplier audit guide: 10 warning signs to spot before selecting a manufacturing partner in Thailand.",
       eyebrow: "Free Quality Audit Guide",
       title: "10 Red Flags When Sourcing Suppliers in Thailand",
       subtitle:
         "A free quality audit guide for manufacturing leaders. Spot the warning signs before they cost you a shipment, a client relationship, or your reputation.",
-      years: "20+ years",
-      yearsSub: "of field experience in Asia",
-      factories: "500+ factories",
-      factoriesSub: "audited across Thailand",
+      years: "20 years",
+      yearsSub: "of industrial experience",
+      factories: "Regional expertise",
+      factoriesSub: "across Southeast Asia",
       getGuideCta: "Get the Free Guide",
       insideTitle: "What's Inside the Guide",
       insideSubtitle:
-        "Ten warning signs, drawn from hundreds of factory audits, that reveal supplier risk before you place a purchase order.",
+        "Ten practical warning signs that can reveal supplier risk before you place a purchase order.",
       redFlags: [
         "Unrealistic lead time guarantees",
         "Inconsistent production records",
@@ -247,11 +247,11 @@ export const translations: Record<Language, Translations> = {
       successBodyEnd: "your free guide is on its way.",
       ctaTitle: "Ready for a Professional Supplier Audit?",
       ctaBody:
-        "Let our team assess your current suppliers and flag risks before they become problems.",
+        "Let me help you assess your current suppliers and identify risks before they become problems.",
       ctaButton: "Schedule a Consultation",
     },
     contact: {
-      metaTitle: "Schedule a Supplier Audit Consultation",
+      metaTitle: "Discuss Your Industrial Project",
       metaDescription:
         "Talk to our supplier quality and sourcing risk experts about factory audits, supplier selection, and production readiness across Asia.",
       title: "Schedule a Consultation",
@@ -319,9 +319,9 @@ export const translations: Record<Language, Translations> = {
       registerButton: "Continuer vers l'inscription",
     },
     home: {
-      metaTitle: "Audits Qualité Fournisseurs & Conseil en Risque d'Approvisionnement en Asie",
+      metaTitle: "Ingénierie industrielle et qualité fournisseurs en Asie",
       metaDescription:
-        "Audits fournisseurs indépendants, inspections d'usines et gestion du risque d'approvisionnement en Asie. 20+ ans d'expérience terrain, 500+ usines auditées. Planifiez une consultation.",
+        "Accompagnement indépendant en ingénierie industrielle, production et qualité fournisseurs pour les entreprises internationales en Asie.",
       heroTitle: "Maîtrise du risque fournisseur en Asie",
       heroSubtitle:
         "Partenaire local et indépendant en Asie pour réduire vos risques de fabrication",
@@ -330,10 +330,10 @@ export const translations: Record<Language, Translations> = {
       pillarsTitle: "Quatre piliers de la maîtrise du risque fournisseur",
       pillarsSubtitle:
         "Une approche structurée couvrant tout le cycle de vie du fournisseur, de la sélection à la remédiation.",
-      years: "20+ ans",
-      yearsSub: "d'expérience terrain en Asie",
-      factories: "500+ usines",
-      factoriesSub: "auditées à travers l'Asie",
+      years: "20 ans",
+      yearsSub: "d’expérience industrielle",
+      factories: "Expertise régionale",
+      factoriesSub: "en Asie du Sud-Est",
       trustedBy:
         "La confiance d'acheteurs, responsables sourcing, marques e-commerce, importateurs et distributeurs",
       portfolioTitle: "Exemples de projets",
@@ -380,19 +380,19 @@ export const translations: Record<Language, Translations> = {
     auditGuide: {
       metaTitle: "Guide Gratuit : 10 Signaux d'Alerte Sourcing Fournisseurs en Thaïlande",
       metaDescription:
-        "Checklist gratuite d'audit fournisseur : 10 signaux d'alerte à repérer avant de sourcer des usines en Thaïlande, basée sur 500+ audits d'usines en Asie.",
+        "Guide gratuit d’audit fournisseur : 10 signaux d’alerte à repérer avant de choisir un partenaire industriel en Thaïlande.",
       eyebrow: "Guide d'audit qualité gratuit",
       title: "10 signaux d'alerte lors du sourcing de fournisseurs en Thaïlande",
       subtitle:
         "Un guide d'audit qualité gratuit pour les responsables de production. Repérez les signaux d'alerte avant qu'ils ne vous coûtent une expédition, une relation client ou votre réputation.",
-      years: "20+ ans",
-      yearsSub: "d'expérience terrain en Asie",
-      factories: "500+ usines",
-      factoriesSub: "auditées en Thaïlande",
+      years: "20 ans",
+      yearsSub: "d’expérience industrielle",
+      factories: "Expertise régionale",
+      factoriesSub: "en Asie du Sud-Est",
       getGuideCta: "Obtenir le guide gratuit",
       insideTitle: "Le contenu du guide",
       insideSubtitle:
-        "Dix signaux d'alerte, tirés de centaines d'audits d'usines, qui révèlent le risque fournisseur avant de passer commande.",
+        "Dix signaux d’alerte concrets pour mieux identifier les risques fournisseurs avant de passer commande.",
       redFlags: [
         "Délais de livraison irréalistes",
         "Registres de production incohérents",
@@ -421,7 +421,7 @@ export const translations: Record<Language, Translations> = {
       successBodyEnd: "votre guide gratuit arrive.",
       ctaTitle: "Prêt pour un audit fournisseur professionnel ?",
       ctaBody:
-        "Laissez notre équipe évaluer vos fournisseurs actuels et détecter les risques avant qu'ils ne deviennent des problèmes.",
+        "Je vous accompagne dans l’évaluation de vos fournisseurs actuels et l’identification des risques avant qu’ils ne deviennent des problèmes.",
       ctaButton: "Planifier une consultation",
     },
     contact: {
@@ -494,9 +494,9 @@ export const translations: Record<Language, Translations> = {
       registerButton: "Weiter zur Registrierung",
     },
     home: {
-      metaTitle: "Lieferantenqualitätsaudits & Beschaffungsrisikoberatung in Asien",
+      metaTitle: "Industrielle Unterstützung in Engineering und Lieferantenqualität in Asien",
       metaDescription:
-        "Unabhängige Lieferantenaudits, Werksinspektionen und Beschaffungsrisikomanagement in Asien. Über 20 Jahre Felderfahrung, mehr als 500 auditierte Werke. Vereinbaren Sie ein Beratungsgespräch.",
+        "Unabhängige industrielle Unterstützung in Engineering, Fertigung und Lieferantenqualität für internationale Unternehmen in Asien.",
       heroTitle: "Lieferantenrisiken in Asien beherrschen",
       heroSubtitle:
         "Ihr lokaler und unabhängiger Partner in Asien zur Reduzierung Ihrer Fertigungsrisiken",
@@ -505,10 +505,10 @@ export const translations: Record<Language, Translations> = {
       pillarsTitle: "Vier Säulen der Lieferantenrisikokontrolle",
       pillarsSubtitle:
         "Ein strukturierter Ansatz für den gesamten Lieferantenlebenszyklus - von der Auswahl bis zur Stabilisierung.",
-      years: "Über 20 Jahre",
-      yearsSub: "Felderfahrung in Asien",
-      factories: "Mehr als 500 Werke",
-      factoriesSub: "in ganz Asien auditiert",
+      years: "20 Jahre",
+      yearsSub: "Industrieerfahrung",
+      factories: "Regionale Expertise",
+      factoriesSub: "in Südostasien",
       trustedBy:
         "Vertraut von Unternehmenseinkäufern, Sourcing-Managern, E-Commerce-Marken, Importeuren und Distributoren",
       portfolioTitle: "Ausgewählte Projekte",
@@ -551,19 +551,19 @@ export const translations: Record<Language, Translations> = {
     auditGuide: {
       metaTitle: "Kostenloser Leitfaden: 10 Warnsignale beim Lieferantensourcing in Thailand",
       metaDescription:
-        "Kostenlose Checkliste für Lieferantenaudits: 10 Warnsignale vor der Auswahl eines Werks in Thailand, basierend auf mehr als 500 Werksaudits in Asien.",
+        "Kostenloser Leitfaden für Lieferantenaudits: 10 Warnsignale vor der Auswahl eines Fertigungspartners in Thailand.",
       eyebrow: "Kostenloser Leitfaden für Qualitätsaudits",
       title: "10 Warnsignale beim Sourcing von Lieferanten in Thailand",
       subtitle:
         "Ein kostenloser Qualitätsaudit-Leitfaden für Produktionsverantwortliche. Erkennen Sie Warnsignale, bevor sie Sie eine Lieferung, eine Kundenbeziehung oder Ihren Ruf kosten.",
-      years: "Über 20 Jahre",
-      yearsSub: "Felderfahrung in Asien",
-      factories: "Mehr als 500 Werke",
-      factoriesSub: "in Thailand auditiert",
+      years: "20 Jahre",
+      yearsSub: "Industrieerfahrung",
+      factories: "Regionale Expertise",
+      factoriesSub: "in Südostasien",
       getGuideCta: "Kostenlosen Leitfaden erhalten",
       insideTitle: "Das erwartet Sie im Leitfaden",
       insideSubtitle:
-        "Zehn Warnsignale aus Hunderten von Werksaudits, die Lieferantenrisiken sichtbar machen, bevor Sie eine Bestellung aufgeben.",
+        "Zehn praktische Warnsignale, die Lieferantenrisiken sichtbar machen können, bevor Sie eine Bestellung aufgeben.",
       redFlags: [
         "Unrealistische Lieferzeitversprechen",
         "Widersprüchliche Produktionsaufzeichnungen",
@@ -592,7 +592,7 @@ export const translations: Record<Language, Translations> = {
       successBodyEnd: "Ihr kostenloser Leitfaden ist unterwegs.",
       ctaTitle: "Bereit für ein professionelles Lieferantenaudit?",
       ctaBody:
-        "Lassen Sie Ihr Lieferantennetzwerk von uns bewerten, damit Risiken erkannt werden, bevor daraus Probleme entstehen.",
+        "Ich unterstütze Sie bei der Bewertung Ihrer Lieferanten, um Risiken zu erkennen, bevor daraus Probleme entstehen.",
       ctaButton: "Beratungsgespräch vereinbaren",
     },
     contact: {

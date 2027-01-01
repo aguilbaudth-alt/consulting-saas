@@ -3,88 +3,66 @@ import { Link, Outlet } from "react-router-dom";
 import { useAuth } from "../context/useAuth";
 import { useLanguage } from "../context/useLanguage";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { marketing } from "../i18n/marketing";
 
 export const MarketingLayout = () => {
   const { user, logout } = useAuth();
   const { t, language } = useLanguage();
+  const copy = marketing[language];
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const routes = [
+    { to: `/${language}#services`, label: copy.nav.services },
+    { to: `/${language}#portfolio`, label: copy.nav.projects },
+    { to: `/${language}/about`, label: copy.nav.about },
+    { to: `/${language}/contact`, label: copy.nav.contact },
+  ];
+  const contact = `/${language}/contact`;
   const signInArea = user ? (
-    <div className="flex items-center gap-4 text-sm text-slate-600">
-      <span>
-        {t.nav.welcomeBack} {user.name.split(" ")[0]}
-      </span>
-      <button
-        onClick={logout}
-        className="rounded-md border border-slate-300 px-3 py-1.5 transition hover:bg-slate-100"
-      >
-        {t.nav.signOut}
-      </button>
+    <div className="flex items-center gap-3 text-sm text-slate-600">
+      <span>{t.nav.welcomeBack} {user.name.split(" ")[0]}</span>
+      <button onClick={logout} className="rounded-md border border-slate-300 px-3 py-1.5 transition hover:bg-slate-100">{t.nav.signOut}</button>
     </div>
   ) : (
-    <Link to="/login" className="text-sm font-medium text-slate-500 hover:text-blue-900">
-      {t.nav.signIn}
-    </Link>
+    <Link to="/login" className="text-sm font-medium text-slate-500 hover:text-blue-900">{t.nav.signIn}</Link>
   );
 
   return (
     <div className="min-h-screen bg-white text-slate-900">
-      <header className="border-b border-slate-100">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-          <Link to={`/${language}`} className="text-lg font-semibold text-blue-950">
-            LEANOVEX Consulting
-          </Link>
-
-          <div className="hidden items-center gap-6 sm:flex">
-            <Link
-              to={`/${language}/about`}
-              className="text-sm font-medium text-slate-600 hover:text-blue-900"
-            >
-              {t.nav.about}
-            </Link>
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-6 lg:py-4">
+          <Link to={`/${language}`} onClick={() => setMenuOpen(false)} className="text-base font-bold tracking-tight text-blue-950 sm:text-lg">LEANOVEX <span className="font-medium">Consulting</span></Link>
+          <nav className="hidden items-center gap-4 lg:flex">
+            {routes.map((route) => <Link key={route.to} to={route.to} className="text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
+          </nav>
+          <div className="hidden items-center gap-4 lg:flex">
             <LanguageSwitcher />
             {signInArea}
+            <Link to={contact} className="rounded-md bg-blue-800 px-4 py-2 text-center text-sm font-semibold text-white transition hover:bg-blue-700">{copy.discuss}</Link>
           </div>
-
-          <div className="flex items-center gap-3 sm:hidden">
+          <div className="flex items-center gap-2 lg:hidden">
             <LanguageSwitcher />
-            <button
-              type="button"
-              onClick={() => setMenuOpen((open) => !open)}
-              aria-label="Toggle menu"
-              aria-expanded={menuOpen}
-              className="flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 text-slate-600"
-            >
-              {menuOpen ? "✕" : "☰"}
-            </button>
+            <button type="button" onClick={() => setMenuOpen((open) => !open)} aria-label={copy.nav.menu} aria-expanded={menuOpen} className="flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 text-slate-600">{menuOpen ? "✕" : "☰"}</button>
           </div>
+          <Link to={contact} onClick={() => setMenuOpen(false)} className="w-full rounded-md bg-blue-800 px-3 py-2 text-center text-sm font-semibold text-white transition hover:bg-blue-700 lg:hidden">{copy.discuss}</Link>
         </div>
-
         {menuOpen && (
-          <div className="border-t border-slate-100 px-6 py-4 sm:hidden">
+          <nav className="border-t border-slate-100 px-6 py-4 lg:hidden">
             <div className="flex flex-col items-start gap-4">
-              <Link
-                to={`/${language}/about`}
-                onClick={() => setMenuOpen(false)}
-                className="text-sm font-medium text-slate-600 hover:text-blue-900"
-              >
-                {t.nav.about}
-              </Link>
+              {routes.map((route) => <Link key={route.to} to={route.to} onClick={() => setMenuOpen(false)} className="text-sm font-medium text-slate-600 hover:text-blue-900">{route.label}</Link>)}
               {signInArea}
             </div>
-          </div>
+          </nav>
         )}
       </header>
-
-      <Outlet />
-
+      <main><Outlet /></main>
       <footer className="bg-slate-950 py-10 text-slate-400">
         <div className="mx-auto max-w-6xl px-6 text-center text-sm">
           <p className="font-semibold text-slate-200">LEANOVEX Consulting</p>
-          <p className="mt-2">{t.footer.tagline}</p>
-          <p className="mt-4">
-            &copy; {new Date().getFullYear()} LEANOVEX Consulting. {t.footer.rights}
-          </p>
+          <p className="mt-2">{copy.footer}</p>
+          <nav className="mt-5 flex flex-wrap justify-center gap-5">
+            {routes.map((route) => <Link key={route.to} to={route.to} className="text-slate-200 hover:text-white">{route.label}</Link>)}
+          </nav>
+          <p className="mt-4">&copy; {new Date().getFullYear()} LEANOVEX Consulting. {t.footer.rights}</p>
         </div>
       </footer>
     </div>

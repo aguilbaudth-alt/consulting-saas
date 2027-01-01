@@ -4,7 +4,7 @@ import { useLocation } from "react-router-dom";
 const SITE_URL = "https://www.leanovex.com";
 const DEFAULT_TITLE = "LEANOVEX Consulting";
 const DEFAULT_DESCRIPTION =
-  "Supplier quality audits and sourcing risk consulting across Asia. 20+ years of field experience, 500+ factories audited.";
+  "Independent industrial engineering, manufacturing and supplier quality support in Asia.";
 
 const setLink = (rel: string, hreflang: string | null, href: string) => {
   const selector = hreflang ? `link[rel="${rel}"][hreflang="${hreflang}"]` : `link[rel="${rel}"]`;
@@ -22,15 +22,16 @@ export const usePageMeta = (title?: string, description?: string) => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    document.title = title ? `${title} | LEANOVEX Consulting` : DEFAULT_TITLE;
+    const pathLang = pathname.split("/")[1];
+    const lang = pathLang === "fr" || pathLang === "de" ? pathLang : "en";
+    const localizedTitle = title?.replace(/ Case Study$/, lang === "fr" ? " | Étude de cas" : lang === "de" ? " | Fallstudie" : " | Case Study");
+    document.title = localizedTitle ? `${localizedTitle} | LEANOVEX Consulting` : DEFAULT_TITLE;
 
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
       meta.setAttribute("content", description ?? DEFAULT_DESCRIPTION);
     }
 
-    const pathLang = pathname.split("/")[1];
-    const lang = pathLang === "fr" || pathLang === "de" ? pathLang : "en";
     document.documentElement.lang = lang;
 
     const restOfPath = pathname.replace(/^\/(en|fr|de)/, "");
