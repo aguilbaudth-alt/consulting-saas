@@ -199,7 +199,51 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       ],
     },
   },
-  { slug: "ista", name: "ISTA", logo: "/logos/ista.png" },
+  {
+    "slug": "ista",
+    "name": "ISTA",
+    "logo": "/logos/ista.png",
+    "sector": {
+      "en": "Smart metering & connected devices — regional engineering and supplier quality",
+      "fr": "Comptage intelligent et objets connectés – ingénierie régionale et qualité fournisseurs",
+      "de": "Intelligente Messtechnik und vernetzte Geräte – regionales Engineering und Lieferantenqualität"
+    },
+    "summary": {
+      "en": "Eight years leading ista’s Engineering & Quality organisation in Asia (2018–2026), based in Bangkok. Regional technical and quality support for smart metering, smart-home and IoT products within a group serving over 13 million homes worldwide during this period.",
+      "fr": "Huit années à la direction de l’ingénierie et de la qualité d’ista en Asie (2018–2026), depuis Bangkok. Accompagnement technique et qualité régional pour les produits de comptage intelligent, de smart home et d’IoT, au sein d’un groupe desservant plus de 13 millions de logements dans le monde pendant cette période.",
+      "de": "Acht Jahre Leitung der Engineering- und Qualitätsorganisation von ista in Asien (2018–2026), mit Sitz in Bangkok. Regionale technische und qualitätsbezogene Unterstützung für intelligente Messtechnik, Smart-Home- und IoT-Produkte innerhalb einer Unternehmensgruppe, die in diesem Zeitraum weltweit mehr als 13 Millionen Wohnungen versorgte."
+    },
+    "challenge": {
+      "en": "As a European metering business working with manufacturing partners in Asia, ista needed close coordination between European engineering stakeholders and local suppliers. The challenge was to support new products and manufacturing processes while maintaining quality and delivery performance across multiple suppliers, technologies and cultures.",
+      "fr": "Entreprise européenne de comptage travaillant avec des partenaires industriels en Asie, ista avait besoin d’une coordination étroite entre les équipes d’ingénierie européennes et les fournisseurs locaux. Le défi consistait à accompagner les nouveaux produits et procédés tout en maîtrisant la qualité et les performances de livraison, à travers plusieurs fournisseurs, technologies et cultures.",
+      "de": "Als europäisches Unternehmen für Messtechnik mit Fertigungspartnern in Asien benötigte ista eine enge Koordination zwischen europäischen Engineering-Teams und lokalen Lieferanten. Die Herausforderung bestand darin, neue Produkte und Fertigungsprozesse zu begleiten und gleichzeitig Qualität und Lieferleistung über verschiedene Lieferanten, Technologien und Kulturen hinweg zu sichern."
+    },
+    "approach": {
+      "en": "As Director of Engineering & Quality Asia, led the regional team and Bangkok branch, combining local operational management with engineering and quality oversight. Coordinated electronics and PCBA manufacturing partners in Thailand, Malaysia and China, including new product and process introduction, production transfers, process validation and supplier performance. Supported cross-cultural team development and collaborated with Malaysian universities on plastic injection-moulding projects. Local branch responsibilities also included HR, administration, IT and accounting coordination.",
+      "fr": "En tant que Director of Engineering & Quality Asia, direction de l’équipe régionale et du bureau de Bangkok, en associant management opérationnel local et pilotage technique. Coordination de partenaires de fabrication électronique et PCBA en Thaïlande, Malaisie et Chine : introduction de nouveaux produits et procédés, transferts industriels, validation des processus et performances fournisseurs. Développement des équipes multiculturelles et collaboration avec des universités malaisiennes sur des projets d’injection plastique. Les responsabilités de direction locale comprenaient également les RH, l’administration, l’IT et la coordination comptable.",
+      "de": "Als Director of Engineering & Quality Asia Leitung des regionalen Teams und der Niederlassung Bangkok, mit Verbindung von lokalem operativem Management und technischer Qualitätsverantwortung. Koordination von Elektronik- und PCBA-Fertigungspartnern in Thailand, Malaysia und China, einschließlich Einführung neuer Produkte und Prozesse, Fertigungsverlagerungen, Prozessvalidierung und Lieferantenleistung. Förderung interkultureller Teamentwicklung und Zusammenarbeit mit malaysischen Universitäten an Kunststoffspritzgussprojekten. Die lokale Niederlassungsleitung umfasste außerdem Personalwesen, Verwaltung, IT und Koordination der Buchhaltung."
+    },
+    "results": {
+      "en": [
+        "Provided a local engineering and quality interface between European teams and Asian manufacturing partners",
+        "Supported industrialization and introduction of new connected-device products and manufacturing processes",
+        "Coordinated regional supplier quality, delivery performance and technical development",
+        "Led a cross-cultural regional organisation combining technical, people and operational responsibilities"
+      ],
+      "fr": [
+        "Relais technique et qualité local entre les équipes européennes et les partenaires de fabrication asiatiques",
+        "Accompagnement de l’industrialisation et de l’introduction de nouveaux produits connectés et procédés de fabrication",
+        "Coordination régionale de la qualité fournisseurs, des performances de livraison et du développement technique",
+        "Direction d’une organisation régionale multiculturelle intégrant responsabilités techniques, humaines et opérationnelles"
+      ],
+      "de": [
+        "Lokale Schnittstelle für Engineering und Qualität zwischen europäischen Teams und asiatischen Fertigungspartnern",
+        "Begleitung der Industrialisierung und Einführung neuer vernetzter Produkte und Fertigungsprozesse",
+        "Regionale Koordination von Lieferantenqualität, Lieferleistung und technischer Entwicklung",
+        "Leitung einer interkulturellen regionalen Organisation mit technischen, personellen und operativen Verantwortlichkeiten"
+      ]
+    }
+  },
   { slug: "datamars", name: "DataMars", logo: "/logos/datamars.png" },
   {
     slug: "b-braun",
