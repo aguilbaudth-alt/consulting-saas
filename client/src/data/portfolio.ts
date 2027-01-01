@@ -281,7 +281,54 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       ]
     }
   },
-  { slug: "datamars", name: "DataMars", logo: "/logos/datamars.png" },
+  {
+    slug: "datamars",
+    name: "Datamars",
+    logo: "/logos/datamars.png",
+    sector: {
+      en: "RFID electronics manufacturing — industrial scale-up, automation and process control",
+      fr: "Fabrication électronique RFID – montée en capacité, automatisation et maîtrise des procédés",
+      de: "RFID-Elektronikfertigung – Kapazitätsausbau, Automatisierung und Prozessbeherrschung",
+    },
+    summary: {
+      en: "Industrial transformation of Datamars’ RFID manufacturing operation in Thailand during 2010–2014, with engineering leadership across a growing site of approximately 600 people. The programme combined precision automation, digital process monitoring, quality systems and the development of engineering and production skills.",
+      fr: "Transformation industrielle de l’activité de fabrication RFID de Datamars en Thaïlande entre 2010 et 2014, avec le pilotage de l’ingénierie d’un site en croissance d’environ 600 personnes. Le programme associait automatisation de précision, suivi numérique des procédés, systèmes qualité et développement des compétences techniques et de production.",
+      de: "Industrielle Transformation der RFID-Fertigung von Datamars in Thailand zwischen 2010 und 2014, mit Verantwortung für das Engineering eines wachsenden Standorts mit rund 600 Beschäftigten. Das Programm verband Präzisionsautomatisierung, digitale Prozessüberwachung, Qualitätssysteme und die Weiterentwicklung technischer und produktionsbezogener Kompetenzen.",
+    },
+    challenge: {
+      en: "The factory was expanding rapidly from a relatively small operation with limited automation and process monitoring. Scaling production while maintaining and improving quality required more repeatable processes, stronger control of manufacturing parameters and greater technical capability. A particularly demanding product was a rice-grain-sized RFID transponder, with miniature electronics sealed inside a glass capsule. Operations such as dispensing minute quantities of silicone into glass microtubes required a level of precision and consistency that manual work could not reliably achieve.",
+      fr: "L’usine se développait rapidement à partir d’une structure encore relativement petite, peu automatisée et disposant d’un suivi limité des procédés. La montée en capacité, tout en améliorant la qualité, nécessitait des procédés plus répétables, une maîtrise renforcée des paramètres de fabrication et une montée en compétences. Un produit particulièrement exigeant était le transpondeur RFID de la taille d’un grain de riz, dont l’électronique miniature était encapsulée dans une capsule de verre. Des opérations comme le microdosage de silicone dans les microtubes en verre nécessitaient une précision et une régularité difficiles à atteindre manuellement.",
+      de: "Das Werk wuchs schnell aus einem vergleichsweise kleinen Betrieb mit begrenzter Automatisierung und Prozessüberwachung heraus. Der Kapazitätsausbau bei gleichzeitiger Verbesserung der Qualität erforderte wiederholbare Prozesse, eine bessere Beherrschung der Fertigungsparameter und den Ausbau technischer Kompetenzen. Besonders anspruchsvoll war ein reiskorngroßer RFID-Transponder mit miniaturisierter Elektronik in einer Glaskapsel. Arbeitsgänge wie die Mikrodosierung von Silikon in Glasröhrchen erforderten eine Präzision und Konstanz, die manuell nicht zuverlässig erreichbar war.",
+    },
+    approach: {
+      en: "Led the engineering department of approximately 25 engineers, responsible for manufacturing and process engineering, automation, industrial performance, maintenance and new product introduction. Developed and industrialized automated processes for precision operations, including silicone micro-dispensing. The wider transformation integrated approximately 120 production workstations into real-time statistical process control (SPC) and overall equipment effectiveness (OEE) monitoring, making process and performance data available for improvement. Reinforced industrial KPIs, PPAP, continuous improvement practices and technical skills development to support sustainable scale-up.",
+      fr: "Pilotage d’un département d’ingénierie d’environ 25 ingénieurs, couvrant l’ingénierie des procédés et de production, l’automatisation, la performance industrielle, la maintenance et l’introduction de nouveaux produits. Développement et industrialisation de procédés automatisés pour les opérations de précision, dont le microdosage de silicone. Dans le cadre de la transformation, environ 120 postes de production ont été intégrés à un suivi en temps réel de la maîtrise statistique des procédés (SPC) et du taux de rendement synthétique (TRS/OEE), afin d’exploiter les données de fabrication et de performance. Renforcement des indicateurs industriels, du PPAP, des pratiques d’amélioration continue et des compétences techniques pour accompagner durablement la croissance.",
+      de: "Leitung eines Engineering-Bereichs mit rund 25 Ingenieuren, verantwortlich für Fertigungs- und Verfahrenstechnik, Automatisierung, industrielle Leistung, Instandhaltung und die Einführung neuer Produkte. Entwicklung und Industrialisierung automatisierter Präzisionsprozesse, darunter die Silikon-Mikrodosierung. Im Rahmen der Transformation wurden rund 120 Fertigungsarbeitsplätze in eine Echtzeitüberwachung der statistischen Prozessregelung (SPC) und der Gesamtanlageneffektivität (OEE) integriert. Industrielle Kennzahlen, PPAP, kontinuierliche Verbesserung und technische Kompetenzen wurden ausgebaut, um nachhaltiges Wachstum zu unterstützen.",
+    },
+    results: {
+      en: [
+        "Supported the expansion of the Thai manufacturing site as its workforce approximately doubled to around 600 people",
+        "Built and led an engineering department of approximately 25 engineers covering process development, automation and industrial performance",
+        "Integrated approximately 120 production workstations into real-time SPC and OEE monitoring",
+        "Automated precision manufacturing operations that were difficult to perform consistently by hand, including silicone micro-dispensing for glass-encapsulated RFID transponders",
+        "Strengthened process control, quality systems, PPAP and continuous improvement capabilities",
+      ],
+      fr: [
+        "Accompagnement de la montée en capacité du site thaïlandais, dont les effectifs ont approximativement doublé pour atteindre environ 600 personnes",
+        "Structuration et pilotage d’un département d’ingénierie d’environ 25 ingénieurs couvrant les procédés, l’automatisation et la performance industrielle",
+        "Intégration d’environ 120 postes de production dans un suivi SPC et TRS/OEE en temps réel",
+        "Automatisation d’opérations de précision difficiles à réaliser de façon répétable manuellement, dont le microdosage de silicone pour les transpondeurs RFID encapsulés dans du verre",
+        "Renforcement de la maîtrise des procédés, des systèmes qualité, du PPAP et des capacités d’amélioration continue",
+      ],
+      de: [
+        "Unterstützung des Kapazitätsausbaus am thailändischen Fertigungsstandort, dessen Belegschaft sich auf rund 600 Personen etwa verdoppelte",
+        "Aufbau und Leitung eines Engineering-Bereichs mit rund 25 Ingenieuren für Prozessentwicklung, Automatisierung und industrielle Leistung",
+        "Integration von rund 120 Fertigungsarbeitsplätzen in die Echtzeitüberwachung von SPC und OEE",
+        "Automatisierung von Präzisionsarbeitsgängen, die manuell schwer reproduzierbar waren, darunter die Silikon-Mikrodosierung für RFID-Transponder in Glaskapseln",
+        "Stärkung der Prozessbeherrschung, Qualitätssysteme, PPAP und Kompetenzen zur kontinuierlichen Verbesserung",
+      ],
+    },
+  },
   {
     slug: "b-braun",
     name: "B.Braun",
