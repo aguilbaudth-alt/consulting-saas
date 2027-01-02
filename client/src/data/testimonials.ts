@@ -54,9 +54,9 @@ export const TESTIMONIALS: Testimonial[] = [
     company: "Renault Nissan",
     photo: "/testimonials/renault-nissan.jpg",
     quote: {
-      en: "Our LEANOVEX engineer was a very effective partner, showing great skill and professional rigor on every topic he managed. Trust and professionalism are two qualities I valued highly working with him.",
-      fr: "L'ingénieur LEANOVEX s'est révélé un partenaire très efficace, faisant preuve de grandes compétences et d'une rigueur professionnelle sur chaque sujet traité. La confiance et le professionnalisme sont deux qualités que j'ai particulièrement appréciées chez lui.",
-      de: "Der Ingenieur von LEANOVEX war ein äußerst effektiver Partner und überzeugte bei jedem betreuten Thema durch hohe Kompetenz und professionelle Sorgfalt. Vertrauen und Professionalität waren zwei Eigenschaften, die ich in der Zusammenarbeit besonders geschätzt habe.",
+      en: "Antoine was a very effective partner, showing great skill and professional rigor on every topic he managed. Trust and professionalism are two qualities I valued highly working with him.",
+      fr: "Antoine s'est révélé un partenaire très efficace, faisant preuve de grandes compétences et d'une rigueur professionnelle sur chaque sujet traité. La confiance et le professionnalisme sont deux qualités que j'ai particulièrement appréciées chez lui.",
+      de: "Antoine war ein äußerst effektiver Partner und überzeugte bei jedem betreuten Thema durch hohe Kompetenz und professionelle Sorgfalt. Vertrauen und Professionalität waren zwei Eigenschaften, die ich in der Zusammenarbeit besonders geschätzt habe.",
     },
   },
   {
