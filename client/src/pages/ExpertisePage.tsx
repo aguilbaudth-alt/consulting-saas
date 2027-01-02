@@ -3,6 +3,7 @@ import { useLanguage } from "../context/useLanguage";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { expertise, resourceSlugs, serviceSlugs } from "../i18n/expertise";
 import { marketing } from "../i18n/marketing";
+import { ResourceGuide } from "../components/ResourceGuide";
 
 export const ExpertisePage = ({ resource = false }: { resource?: boolean }) => {
   const { slug } = useParams();
@@ -24,7 +25,9 @@ export const ExpertisePage = ({ resource = false }: { resource?: boolean }) => {
       <p className="mt-5 text-xl leading-relaxed text-slate-700">{description}</p>
       {resource ? <>
         <p className="mt-4 text-sm text-slate-500">{detail.author}</p>
-        <ol className="mt-10 space-y-8">
+        <ResourceGuide slug={resourceSlugs[index]} language={language} />
+        <h2 className="mt-12 text-2xl font-bold text-blue-950">{{ en: "Quick recap: five steps", fr: "Récapitulatif : cinq étapes", de: "Kurzüberblick: fünf Schritte" }[language]}</h2>
+        <ol className="mt-6 space-y-8">
           {article.steps.map((step, i) => <li key={step.title}><h2 className="text-xl font-bold text-blue-950">{i + 1}. {step.title}</h2><p className="mt-2 leading-relaxed text-slate-700">{step.body}</p></li>)}
         </ol>
         <Link to={`/${language}/audit-guide`} className="mt-8 inline-block font-semibold text-blue-700 underline">{copy.guideCTA}</Link>
