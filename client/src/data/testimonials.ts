@@ -61,7 +61,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Xavier Sustersic",
-    title: { en: "Managing Director at the time", fr: "Directeur général à l’époque", de: "Damals Geschäftsführer" },
+    title: { en: "Managing Director", fr: "Directeur général", de: "Geschäftsführer" },
     company: "Suturex & Renodex",
     photo: "/testimonials/xavier-sustersic.jpg",
     projectSlug: "b-braun",
@@ -74,7 +74,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Christian Narváez",
-    title: { en: "General Manager at the time", fr: "Directeur général à l’époque", de: "Damals Geschäftsführer" },
+    title: { en: "General Manager", fr: "Directeur général", de: "Geschäftsführer" },
     company: "Datamars Thailand",
     photo: "/testimonials/christian-narvaez.jpg",
     projectSlug: "datamars",
