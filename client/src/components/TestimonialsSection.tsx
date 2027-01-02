@@ -33,7 +33,7 @@ export const TestimonialsSection = () => {
           {TESTIMONIALS.map((testimonial) => {
             const name = resolveName(testimonial.name, language);
             const title = resolveName(testimonial.title, language);
-            const project = PORTFOLIO_PROJECTS.find((p) => p.slug === projectSlugs[testimonial.company]);
+            const project = PORTFOLIO_PROJECTS.find((p) => p.slug === (testimonial.projectSlug ?? projectSlugs[testimonial.company]));
             const sentences = testimonial.quote[language].split(/(?<=\.)\s+/);
             const emphasisIndex = name === "Greg Carmer" || name === "Sylvain Blin" ? 1 : 0;
             return (
@@ -49,7 +49,7 @@ export const TestimonialsSection = () => {
                       <p className="font-semibold text-blue-950">{name}</p>
                       <p className="mt-0.5 text-sm leading-snug text-slate-500">{title ? `${title} · ` : ""}{testimonial.company}</p>
                     </div>
-                    {project && <div className="flex h-10 w-20 shrink-0 items-center justify-center"><ClientLogo name={testimonial.company} logo={project.logo} className="max-h-9 max-w-[5rem]" /></div>}
+                    {project && <div className="flex h-10 w-20 shrink-0 items-center justify-center"><ClientLogo name={testimonial.company} logo={testimonial.companyLogo ?? project.logo} className="max-h-9 max-w-[5rem]" /></div>}
                   </div>
                   {project && <Link to={`/${language}/portfolio/${project.slug}`} className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-800 hover:text-blue-600">{projectLabel[language]} <span aria-hidden="true">→</span></Link>}
                 </figcaption>

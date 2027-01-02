@@ -6,6 +6,8 @@ export interface Testimonial {
   company: string;
   photo: string;
   quote: LocalizedText;
+  projectSlug?: string;
+  companyLogo?: string;
 }
 
 export const TESTIMONIALS: Testimonial[] = [
@@ -55,6 +57,31 @@ export const TESTIMONIALS: Testimonial[] = [
       en: "Our LEANOVEX engineer was a very effective partner, showing great skill and professional rigor on every topic he managed. Trust and professionalism are two qualities I valued highly working with him.",
       fr: "L'ingénieur LEANOVEX s'est révélé un partenaire très efficace, faisant preuve de grandes compétences et d'une rigueur professionnelle sur chaque sujet traité. La confiance et le professionnalisme sont deux qualités que j'ai particulièrement appréciées chez lui.",
       de: "Der Ingenieur von LEANOVEX war ein äußerst effektiver Partner und überzeugte bei jedem betreuten Thema durch hohe Kompetenz und professionelle Sorgfalt. Vertrauen und Professionalität waren zwei Eigenschaften, die ich in der Zusammenarbeit besonders geschätzt habe.",
+    },
+  },
+  {
+    name: "Xavier Sustersic",
+    title: { en: "Managing Director at the time", fr: "Directeur général à l’époque", de: "Damals Geschäftsführer" },
+    company: "Suturex & Renodex",
+    photo: "/testimonials/xavier-sustersic.jpg",
+    projectSlug: "b-braun",
+    companyLogo: "/testimonials/suturex-original-logo.jpg",
+    quote: {
+      en: "After working closely with Antoine for 18 months, Xavier praised his technical expertise and leadership in developing a new surgical-needle washing line in Thailand, delivered with attention to quality and schedule. He also highlighted Antoine’s collaboration with the Thai production team to establish quality instructions throughout manufacturing and recommended him without reservation.",
+      fr: "Après 18 mois de collaboration directe, Xavier souligne l’expertise technique et le pilotage d’Antoine dans le développement d’une nouvelle ligne de lavage d’aiguilles chirurgicales en Thaïlande, avec une attention particulière à la qualité et aux délais. Il met également en avant sa collaboration avec l’équipe thaïlandaise pour définir les instructions qualité à chaque étape de fabrication et le recommande sans réserve.",
+      de: "Nach 18 Monaten enger Zusammenarbeit würdigt Xavier Antoines technische Kompetenz und Projektleitung bei der Entwicklung einer neuen Reinigungslinie für chirurgische Nadeln in Thailand, mit besonderem Augenmerk auf Qualität und Termine. Er hebt auch die Zusammenarbeit mit dem thailändischen Produktionsteam bei der Einführung von Qualitätsanweisungen für sämtliche Fertigungsschritte hervor und empfiehlt Antoine ohne Vorbehalt.",
+    },
+  },
+  {
+    name: "Christian Narváez",
+    title: { en: "General Manager at the time", fr: "Directeur général à l’époque", de: "Damals Geschäftsführer" },
+    company: "Datamars Thailand",
+    photo: "/testimonials/christian-narvaez.jpg",
+    projectSlug: "datamars",
+    quote: {
+      en: "Christian described Antoine as highly motivated, proactive and dependable. He highlighted his leadership of the engineering team responsible for new product implementation, process control and maintenance, as well as his role as a trusted point of contact for internal and external stakeholders. He recommended Antoine for engineering leadership roles.",
+      fr: "Christian souligne la motivation, la proactivité et la fiabilité d’Antoine. Il met en avant sa direction de l’équipe d’ingénierie chargée de l’industrialisation des nouveaux produits, de la maîtrise des procédés et de la maintenance, ainsi que son rôle de référent auprès des interlocuteurs internes et externes. Il le recommande pour des fonctions de responsabilité en ingénierie.",
+      de: "Christian hebt Antoines hohe Motivation, Eigeninitiative und Zuverlässigkeit hervor. Er würdigt seine Leitung des Engineering-Teams für die Einführung neuer Produkte, Prozesskontrolle und Instandhaltung sowie seine Rolle als zentraler Ansprechpartner für interne und externe Beteiligte. Er empfiehlt Antoine für verantwortungsvolle Führungsaufgaben im Engineering.",
     },
   },
 ];

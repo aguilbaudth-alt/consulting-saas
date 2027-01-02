@@ -277,8 +277,8 @@ export const translations: Record<Language, Translations> = {
       comingSoon: "Project description coming soon.",
     },
     testimonials: {
-      title: "What our clients say",
-      subtitle: "Feedback from the teams we've worked with.",
+      title: "Testimonials and professional references",
+      subtitle: "Feedback from clients and former managers.",
     },
     about: {
       metaTitle: "About the Founder",
@@ -449,8 +449,8 @@ export const translations: Record<Language, Translations> = {
       comingSoon: "Description du projet à venir.",
     },
     testimonials: {
-      title: "Ce que disent nos clients",
-      subtitle: "Les retours des équipes avec lesquelles nous avons travaillé.",
+      title: "Témoignages et recommandations professionnelles",
+      subtitle: "Les retours de clients et d’anciens responsables.",
     },
     about: {
       metaTitle: "À propos du fondateur",
@@ -617,8 +617,8 @@ export const translations: Record<Language, Translations> = {
       comingSoon: "Projektbeschreibung folgt in Kürze.",
     },
     testimonials: {
-      title: "Was unsere Kunden sagen",
-      subtitle: "Rückmeldungen der Teams, mit denen wir zusammengearbeitet haben.",
+      title: "Kundenstimmen und berufliche Empfehlungen",
+      subtitle: "Rückmeldungen von Kunden und früheren Vorgesetzten.",
     },
     about: {
       metaTitle: "Über den Gründer",
